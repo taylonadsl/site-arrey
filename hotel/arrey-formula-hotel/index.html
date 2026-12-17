@@ -6,16 +6,19 @@
 <meta name="description" content="Arrey Fórmula Hotel, em Teresina (PI): 117 apartamentos no bairro Ilhotas, piscina ao ar livre e auditório para até 50 pessoas.">
 <link rel="canonical" href="https://arreyhotels.com.br/hotel/arrey-formula-hotel/">
 <meta property="og:title" content="Arrey Fórmula Hotel • Teresina, Piauí"><meta property="og:image" content="https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg">
+<meta name="theme-color" content="#5f5f61"><link rel="manifest" href="../../site.webmanifest"><link rel="apple-touch-icon" href="../../assets/logos/icone-192.png">
 <link rel="icon" href="../../assets/logos/arrey-hotels-azul.png">
 <style>:root{--rust:#5f5f61;--rust-texto:#4e4e4e;--claro:#cfcfd1;--ink:#2c2c2e}</style>
-<link rel="stylesheet" href="../../assets/css/hotel.css?v=3"><link rel="stylesheet" href="../../assets/css/desconto.css?v=3">
+<link rel="stylesheet" href="../../assets/css/hotel.css?v=4"><link rel="stylesheet" href="../../assets/css/desconto.css?v=4">
 </head>
 <body>
 <script>
 // Se uma foto não carregar, entra um fundo suave no lugar do ícone quebrado.
 document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||i.dataset.falhou)return;i.dataset.falhou=1;
  if(i.closest('.logo')){i.closest('.logo').classList.add('falta');return}
- if(i.closest('#slides')){i.remove();return}
+ 
+
+ const L={"PICOS-FACHADAA.jpg": "arrey-express-hotel-picos", "arrey-beach-drink.jpg": "arrey-beach-hotel", "arrey-gran-salao.jpg": "salao", "arrey-formula-hotel-lazer.jpg": "arrey-formula-hotel", "arrey-boutique-hotel-localizacao.jpg": "arrey-executive-hotel", "arrey-executive-hotel-lazer1.jpg": "executive-piscina", "Arrey-formula-hotel-itaueira-mobile.png": "arrey-formula-hotel-itaueira", "arrey-urucui-1.jpg": "arrey-formula-hotel-urucui", "arrey-piracuruca1.jpg": "arrey-express-hotel-piracuruca", "picos-interior.jpg": "picos-sala", "arrey-express-hotel-fachada.jpg": "arrey-express-hotel", "arrey-poty-fachada.jpg": "arrey-rio-poty-hotel", "arrey-gran-hotel-acomodacao.jpg": "gran-quarto", "gran-arrey-gastronomia1.jpg": "gran-restaurante", "hotel-arrey-quem-somos.png": "poty-arcos", "sustentabilidade.jpg": "passaro", "Arrey-gran-hotel-resturante-barcelona.png": "arrey-gran-hotel", "arrey-formula.jpg": "formula-fachada"},n=i.src.split('/').pop();i.src='../../assets/fotos/'+(L[n]||'formula-fachada')+'.jpg';return;
  i.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#7fa3a1"/><stop offset=".55" stop-color="#d9c7a8"/><stop offset="1" stop-color="'+getComputedStyle(document.documentElement).getPropertyValue('--rust')+'"/></linearGradient></defs><rect width="800" height="1000" fill="url(#g)"/></svg>')},true);
 </script>
 <header><button id="hamb" aria-label="Abrir menu">☰</button>
@@ -222,6 +225,6 @@ window.HOTEL={
  ]
 };
 </script>
-<script src="../../assets/js/hotel.js?v=3"></script>
-<script src="../../assets/js/desconto.js?v=3"></script>
+<script src="../../assets/js/hotel.js?v=4"></script>
+<script src="../../assets/js/desconto.js?v=4"></script>
 </body></html>

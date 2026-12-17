@@ -15,21 +15,29 @@ if(!calmo){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersec
  el.animate([{translate:l*innerWidth*.35+'px 0',opacity:0},{opacity:1,offset:.5},{translate:'0 0',opacity:1}],{duration:1100,delay:+(el.dataset.e||el.dataset.d||0),easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'})}),{rootMargin:'0px 100% -8% 100%'});
  all('[data-e],[data-d]').forEach(el=>{el.classList.add('antes');io.observe(el)})}
 
+// Fotos: a cópia guardada no site aparece na hora; a original, maior, entra quando carrega (e só se a tela pedir).
+const grande=()=>innerWidth*devicePixelRatio>900;
+function nitida(i,hd){if(!hd||!grande()||navigator.connection?.saveData)return;const n=new Image();n.onload=()=>{if(n.naturalWidth>i.naturalWidth&&i.isConnected)i.src=hd};n.src=hd}
+{const ih=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;ih.unobserve(e.target);nitida(e.target,e.target.dataset.hd)}),{rootMargin:'250px'});all('img[data-hd]').forEach(i=>ih.observe(i))}
+
+// Frase da abertura: as palavras sobem uma a uma
+function escreve(el,txt){const s=document.createElement('span');txt.split(' ').forEach((p,n)=>{const a=document.createElement('span'),b=document.createElement('span');a.className='pal';b.textContent=p;b.style.setProperty('--n',n);a.append(b);s.append(a,' ')});el.replaceChildren(s)}
+
 // Abertura
 const abre=$('.abre');
 if(abre){
  const T=7000,fotos=$('.fotos',abre),bot=all('.indice button'),frase=$('.frase'),nome=$('.quem b'),cid=$('.quem span span'),logo=$('.quem img'),ver=$('.acoes .ver'),res=$('.acoes .res');
  let at=0,rel,parou=calmo;abre.style.setProperty('--t',T+'ms');abre.classList.toggle('parou',parou);
- const carrega=h=>{const i=new Image();i.src=h.foto;return i};
+ const carrega=h=>{const i=new Image();i.src=h.foto;if(h.hd&&grande()){const j=new Image();j.src=h.hd}};
  function vai(k,mao){
   if(mao){parou=true;abre.classList.add('parou')}
   at=(k+H.length)%H.length;const h=H[at];abre.style.setProperty('--c',h.cor);
   bot.forEach((b,i)=>b.setAttribute('aria-current',i===at));const b=bot[at],p=b.parentNode;p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:calmo?'auto':'smooth'});
-  const i=document.createElement('img');i.alt=h.nome+', '+h.cidade;i.className='on';i.src=h.foto;fotos.append(i);
-  if(!calmo){i.animate([{clipPath:'inset(0 0 0 100%)',scale:1.14},{clipPath:'inset(0 0 0 0)',scale:1}],{duration:1300,easing:'cubic-bezier(.16,1,.3,1)'});
-   all('.texto>*',abre).forEach((e,n)=>e.animate([{translate:'-70px 0',opacity:0},{translate:'0 0',opacity:1}],{duration:900,delay:120+n*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}
+  const i=document.createElement('img');i.alt=h.nome+', '+h.cidade;i.className='on';i.src=h.foto;nitida(i,h.hd);fotos.append(i);
+  if(!calmo){i.animate([{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,easing:'cubic-bezier(.16,1,.3,1)'});
+   all('.texto>:not(.frase)',abre).forEach((e,n)=>e.animate([{translate:'-70px 0',opacity:0},{translate:'0 0',opacity:1}],{duration:900,delay:120+n*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}
   setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===i)fotos.firstChild.remove()},1400);
-  frase.textContent=h.frase;nome.textContent=h.nome;cid.textContent=h.cidade+', Piauí';logo.style.display='';logo.hidden=false;logo.alt='';logo.src=h.logo;ver.href=h.link;res.dataset.hotel=h.id;
+  escreve(frase,h.frase);nome.textContent=h.nome;cid.textContent=h.cidade+', Piauí';logo.style.display='';logo.hidden=false;logo.alt='';logo.src=h.logo;ver.href=h.link;res.dataset.hotel=h.id;
   carrega(H[(at+1)%H.length]);clearTimeout(rel);if(!parou)rel=setTimeout(function g(){document.hidden||scrollY>innerHeight?rel=setTimeout(g,1500):vai(at+1)},T)}
  bot.forEach((b,i)=>b.onclick=()=>vai(i,1));vai(0);
  let tx;abre.addEventListener('touchstart',e=>tx=e.target.closest('.indice')?null:e.touches[0].clientX,{passive:true});abre.addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)vai(at+(d<0?1:-1),1)});
@@ -66,4 +74,39 @@ all('form.ficha').forEach(f=>f.onsubmit=async e=>{e.preventDefault();const c={};
 
 // Busca de salas
 const br=$('#pessoas');if(br){const fm=$('#formato'),out=$('.busca output'),cnt=$('#achou');const ve=()=>{const p=+br.value;out.textContent=p+(p===1?' pessoa':' pessoas');let n=0;all('.sal li').forEach(l=>{const q=+(JSON.parse(l.dataset.cap)[fm.value]||0),ok=q>=p;l.classList.toggle('nao',!ok);$('.cap',l).textContent=q?'Até '+q+' pessoas':'Não atende neste formato';n+=ok});cnt.textContent=n?n+(n===1?' sala do Gran Hotel atende':' salas do Gran Hotel atendem')+' este evento.':'Fale com a equipe: o centro de eventos recebe até 1.500 pessoas.'};br.oninput=fm.onchange=ve;ve()}
+
+// Topo: some ao descer e volta ao subir (celular)
+{let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-y0)<8)return;topo.classList.toggle('sobe',innerWidth<=780&&y>y0&&y>500);y0=y},{passive:true})}
+
+// Cartões que se inclinam para o mouse, com a luz acompanhando, como no pop-up
+if(!calmo&&matchMedia('(pointer:fine)').matches)all('.oferta,.vale,.solar a,.uni-l.fo li').forEach(c=>{
+ c.classList.add('incl');
+ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.setProperty('--iy',(x-.5)*13+'deg');c.style.setProperty('--ix',(.5-y)*13+'deg')});
+ c.addEventListener('pointerleave',()=>{c.style.setProperty('--iy','0deg');c.style.setProperty('--ix','0deg')})});
+
+// Mapa do Piauí
+const mp=$('.mapa');if(mp){
+ const pins=all('.pin',mp),pn=$('.painel',mp),pl=$('.placa',mp),av=$('.avm',mp),por=c=>H.filter(h=>h.cidade===c);
+ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+ const foto=h=>{const i=el('img');i.src=h.mini;i.alt='';return i};
+ function mostra(c){
+  pins.forEach(p=>p.setAttribute('aria-pressed',p.dataset.c===c));const p=pins.find(x=>x.dataset.c===c);p.parentNode.append(p);
+  const l=por(c),cx=el('div','cx'+(l.length>1?' varios':''));
+  if(l.length===1){const h=l[0],f=el('div','im');const g=el('img','lg');g.src=h.logo;g.alt='';f.append(foto(h),g);const t=el('div','tx');t.append(el('h3','',h.nome),el('p','',h.end));const a=el('div','acoes'),v=el('a','bt','Conhecer'),r=el('a','bt oco','Traçar rota');v.href=h.link;r.href='https://www.google.com/maps/dir/?api=1&destination='+h.geo;r.target='_blank';r.rel='noopener';a.append(v,r);t.append(a);cx.append(f,t)}
+  else{cx.append(el('h3','',l.length+' hotéis em '+c));l.forEach(h=>{const a=el('a','lin');a.href=h.link;const s=el('span');s.append(el('b','',h.nome),h.end.split(',').slice(0,2).join(','));a.append(foto(h),s);cx.append(a)})}
+  pn.replaceChildren(cx)}
+ pins.forEach(p=>{p.addEventListener('click',()=>mostra(p.dataset.c));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mostra(p.dataset.c);pins.find(x=>x===p).focus()}})});
+ mostra('Barra Grande');
+ new IntersectionObserver((e,o)=>{if(e.at(-1).isIntersecting){o.disconnect();mp.classList.add('viu')}},{threshold:.25}).observe(pl);
+ if(!calmo&&matchMedia('(pointer:fine)').matches){mp.addEventListener('pointermove',e=>{const r=pl.getBoundingClientRect();pl.style.setProperty('--iy',Math.max(-1,Math.min(1,(e.clientX-r.left-r.width/2)/innerWidth*2))*16+'deg');pl.style.setProperty('--ix',-Math.max(-1,Math.min(1,(e.clientY-r.top-r.height/2)/innerHeight*2))*12+'deg')})}
+ // Distância em linha reta, calculada no próprio aparelho: a localização não é enviada a ninguém.
+ const km=([a,b],[c,d])=>{const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742*Math.asin(Math.sqrt(x))};
+ const bp=$('.perto',mp);bp.onclick=()=>{if(!navigator.geolocation){av.textContent='Seu navegador não informa a localização. Escolha uma cidade no mapa.';return}
+  bp.disabled=true;av.textContent='Procurando o hotel mais perto...';
+  navigator.geolocation.getCurrentPosition(g=>{bp.disabled=false;const eu=[g.coords.latitude,g.coords.longitude],m=H.map(h=>[km(eu,h.geo),h]).sort((a,b)=>a[0]-b[0])[0];mostra(m[1].cidade);
+   av.textContent=`O mais perto é o ${m[1].nome}, em ${m[1].cidade}, a cerca de ${m[0]<1?'1':Math.round(m[0]).toLocaleString('pt-BR')} km em linha reta.`;
+   const v=$('.voce',mp),x=(eu[1]+45.99)/5.62*437.6,y=(-2.74-eu[0])/8.19*640;if(x>0&&x<437&&y>0&&y<640){v.setAttribute('cx',x);v.setAttribute('cy',y);v.removeAttribute('hidden')}
+   if(innerWidth<=900)pl.scrollIntoView({block:'start',behavior:'smooth'})
+  },()=>{bp.disabled=false;av.textContent='Não consegui a sua localização. Libere no navegador ou escolha uma cidade no mapa.'},{timeout:9000,maximumAge:3e5})};
+}
 })();
