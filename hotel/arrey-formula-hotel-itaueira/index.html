@@ -8,19 +8,11 @@
 <meta property="og:title" content="Arrey Fórmula Hotel • Itaueira, Piauí"><meta property="og:image" content="https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png">
 <meta name="theme-color" content="#5f5f61"><link rel="manifest" href="../../site.webmanifest"><link rel="apple-touch-icon" href="../../assets/logos/icone-192.png">
 <link rel="icon" href="../../assets/logos/arrey-hotels-azul.png">
-<style>:root{--rust:#5f5f61;--rust-texto:#4e4e4e;--claro:#cfcfd1;--ink:#2c2c2e}</style>
-<link rel="stylesheet" href="../../assets/css/hotel.css?v=4"><link rel="stylesheet" href="../../assets/css/desconto.css?v=4">
+<link rel="stylesheet" href="cores.css?v=7">
+<link rel="stylesheet" href="../../assets/css/hotel.css?v=7"><link rel="stylesheet" href="../../assets/css/setas.css?v=7"><link rel="stylesheet" href="../../assets/css/desconto.css?v=7">
 </head>
 <body>
-<script>
-// Se uma foto não carregar, entra um fundo suave no lugar do ícone quebrado.
-document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||i.dataset.falhou)return;i.dataset.falhou=1;
- if(i.closest('.logo')){i.closest('.logo').classList.add('falta');return}
- 
-
- const L={"PICOS-FACHADAA.jpg": "arrey-express-hotel-picos", "arrey-beach-drink.jpg": "arrey-beach-hotel", "arrey-gran-salao.jpg": "salao", "arrey-formula-hotel-lazer.jpg": "arrey-formula-hotel", "arrey-boutique-hotel-localizacao.jpg": "arrey-executive-hotel", "arrey-executive-hotel-lazer1.jpg": "executive-piscina", "Arrey-formula-hotel-itaueira-mobile.png": "arrey-formula-hotel-itaueira", "arrey-urucui-1.jpg": "arrey-formula-hotel-urucui", "arrey-piracuruca1.jpg": "arrey-express-hotel-piracuruca", "picos-interior.jpg": "picos-sala", "arrey-express-hotel-fachada.jpg": "arrey-express-hotel", "arrey-poty-fachada.jpg": "arrey-rio-poty-hotel", "arrey-gran-hotel-acomodacao.jpg": "gran-quarto", "gran-arrey-gastronomia1.jpg": "gran-restaurante", "hotel-arrey-quem-somos.png": "poty-arcos", "sustentabilidade.jpg": "passaro", "Arrey-gran-hotel-resturante-barcelona.png": "arrey-gran-hotel", "arrey-formula.jpg": "formula-fachada"},n=i.src.split('/').pop();i.src='../../assets/fotos/'+(L[n]||'arrey-formula-hotel-itaueira')+'.jpg';return;
- i.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#7fa3a1"/><stop offset=".55" stop-color="#d9c7a8"/><stop offset="1" stop-color="'+getComputedStyle(document.documentElement).getPropertyValue('--rust')+'"/></linearGradient></defs><rect width="800" height="1000" fill="url(#g)"/></svg>')},true);
-</script>
+<script src="fotos.js?v=7"></script>
 <header><button id="hamb" aria-label="Abrir menu">☰</button>
 <nav><a href="#hotel">Conheça</a><a href="#suites">Quartos</a><a href="#experiencias">No hotel</a></nav>
 <a href="#inicio" class="logo" aria-label="Arrey Fórmula Hotel Itaueira, início"><img src="../../assets/logos/arrey-formula-hotel-itaueira.png" alt="Arrey Fórmula Hotel Itaueira"><span class="semlogo"><img src="../../assets/logos/arrey-hotels-branco.png" alt="">Fórmula</span></a>
@@ -65,144 +57,7 @@ document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||i.d
 </main>
 <button class="mobile reserve">Reservar</button>
 <dialog><button id="close" aria-label="Fechar">×</button><div id="content"></div></dialog>
-<script>
-/* TEXTOS E FOTOS DO HOTEL. Para trocar uma foto, troque só o endereço.
-   quartos: nome, fotos, hóspedes, texto, m² · experiencias: nome, texto, fotos, link */
-window.HOTEL={
- "nome": "Arrey Fórmula Hotel",
- "cidade": "Itaueira",
- "geo": "-7.59727,-43.032237",
- "tour": null,
- "desbravador": true,
- "hero": [
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
- ],
- "galeria": [
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg",
-  "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg"
- ],
- "rede": [
-  [
-   "Arrey Boutique Hotel",
-   "Barra Grande",
-   "../arrey-boutique-hotel/index.html"
-  ],
-  [
-   "Arrey Beach Hotel",
-   "Parnaíba",
-   "../arrey-beach-hotel/index.html"
-  ],
-  [
-   "Arrey Rio Poty Hotel",
-   "Luís Correia",
-   "../arrey-rio-poty-hotel/index.html"
-  ],
-  [
-   "Arrey Gran Hotel",
-   "Teresina",
-   "../arrey-gran-hotel/index.html"
-  ],
-  [
-   "Arrey Executive Hotel",
-   "Teresina",
-   "../arrey-executive-hotel/index.html"
-  ],
-  [
-   "Arrey Fórmula Hotel",
-   "Teresina",
-   "../arrey-formula-hotel/index.html"
-  ],
-  [
-   "Arrey Express Hotel",
-   "Teresina",
-   "../arrey-express-hotel/index.html"
-  ],
-  [
-   "Arrey Express Hotel",
-   "Piracuruca",
-   "../arrey-express-hotel-piracuruca/index.html"
-  ],
-  [
-   "Arrey Express Hotel",
-   "Picos",
-   "../arrey-express-hotel-picos/index.html"
-  ],
-  [
-   "Arrey Fórmula Hotel",
-   "Uruçuí",
-   "../arrey-formula-hotel-urucui/index.html"
-  ]
- ],
- "quartos": [
-  [
-   "Casal ou Single",
-   [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal4.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal5.jpg"
-   ],
-   2,
-   "Cama de casal.",
-   21
-  ],
-  [
-   "Duplo",
-   [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg"
-   ],
-   2,
-   "Duas camas de solteiro.",
-   21
-  ],
-  [
-   "Triplo",
-   [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo4.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo5.jpg"
-   ],
-   3,
-   "Três camas de solteiro.",
-   21
-  ]
- ],
- "experiencias": [
-  [
-   "Café da manhã",
-   "Tapioca, cuscuz, frutas e pães para começar o dia.",
-   [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
-   ],
-   null
-  ],
-  [
-   "Apartamentos amplos",
-   "Cama box, ar-condicionado e frigobar em todos.",
-   [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg"
-   ],
-   null
-  ]
- ]
-};
-</script>
-<script src="../../assets/js/hotel.js?v=4"></script>
-<script src="../../assets/js/desconto.js?v=4"></script>
+<script src="dados.js?v=7"></script>
+<script src="../../assets/js/hotel.js?v=7"></script><script src="../../assets/js/setas.js?v=7"></script>
+<script src="../../assets/js/desconto.js?v=7"></script>
 </body></html>
