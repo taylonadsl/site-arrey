@@ -49,9 +49,12 @@ all('[data-reserva]').forEach(b=>b.addEventListener('click',e=>{if(!fr)return;e.
 
 // Leque
 const lq=$('.leque');if(lq){const it=all('article',lq);const liga=x=>it.forEach(a=>a.classList.toggle('on',a===x));let esp;
- it.forEach(a=>{a.onclick=()=>liga(a);a.addEventListener('focusin',()=>liga(a));a.onpointerenter=e=>{if(e.pointerType==='mouse'&&innerWidth>780){clearTimeout(esp);esp=setTimeout(()=>liga(a),110)}};a.onpointerleave=()=>clearTimeout(esp);
+ it.forEach(a=>{a.onclick=()=>{const abriu=!a.classList.contains("on");liga(a);if(abriu&&innerWidth<=900){const v=it.filter(x=>!x.hidden);scrollTo({top:lq.getBoundingClientRect().top+scrollY+v.indexOf(a)*74-84,behavior:calmo?"auto":"smooth"})}};a.addEventListener('focusin',()=>liga(a));a.onpointerenter=e=>{if(e.pointerType==='mouse'&&innerWidth>780){clearTimeout(esp);esp=setTimeout(()=>liga(a),110)}};a.onpointerleave=()=>clearTimeout(esp);
   $('[data-hotel]',a).onclick=e=>{e.preventDefault();const s=$('#hotel-sel');s.value=e.target.dataset.hotel;s.onchange();$('.reserva').scrollIntoView({block:'center'});$('.chega').focus({preventScroll:true})}});
  all('.filtros button').forEach(b=>b.onclick=()=>{all('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));const r=b.dataset.r;it.forEach(a=>a.hidden=r!=='todos'&&a.dataset.r!==r);lq.scrollTo({left:0});liga(it.find(a=>!a.hidden))});}
+
+// No celular, o WhatsApp some enquanto há campos ou a abertura na tela, para não cobrir nada
+const zap=$('.zap');if(zap&&innerWidth<=780){const vis=new Set(),iz=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));zap.classList.toggle('some',vis.size>0)});all('.abre,.reserva,.ficha,.pe').forEach(x=>iz.observe(x))}
 
 // Vídeo só toca quando aparece
 const v=$('.indica video');if(v&&!calmo)new IntersectionObserver(e=>e.at(-1).isIntersecting?v.play().catch(()=>{}):v.pause(),{rootMargin:'150px'}).observe(v);
