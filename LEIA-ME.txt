@@ -1,0 +1,18 @@
+SITE ARREY HOTELS
+Abra index.html para ver a página inicial (com internet, porque as fotos vêm do site atual).
+
+LOGOS
+Todas em assets/logos, em branco com fundo transparente. Para trocar uma, salve a nova por cima com o mesmo nome.
+
+CORES
+Página do hotel: segunda linha de <style> do index.html de cada hotel (--rust é a cor principal).
+Página inicial: bloco window.HOTEIS, no fim do index.html.
+
+POP-UP DE 15%
+assets/js/desconto.js. No topo ficam ENVIO (endereço que recebe os cadastros), ESPERA, INCLINA e DESLOCA.
+Com ENVIO vazio, todos os formulários do site abrem o WhatsApp da central com a mensagem pronta.
+
+PUBLICAÇÃO
+As pastas seguem os endereços do site atual (hotel/arrey-gran-hotel, eventos, contato...).
+Mantenha a pasta wp-content/uploads no servidor: é de lá que vêm as fotos.
+Continuam apontando para o site atual: pacotes (oferta/...), política de privacidade e o texto de lua de mel.
