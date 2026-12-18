@@ -1,0 +1,131 @@
+# Painel de edição do site (Pages CMS): https://app.pagescms.org
+# Este arquivo diz o que pode ser editado. Não precisa mexer nele.
+
+media:
+  input: assets/fotos/enviadas
+  output: assets/fotos/enviadas
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: hoteis
+    label: Páginas dos hotéis
+    type: collection
+    path: conteudo/hoteis
+    format: json
+    view:
+      fields: [nome, cidade]
+      primary: nome
+    fields:
+      - { name: nome, label: Hotel, type: string, readonly: true }
+      - { name: cidade, label: Cidade, type: string, readonly: true }
+      - name: titulo
+        label: Frase grande da abertura
+        type: text
+        description: "Enter pula linha. Palavras entre *asteriscos* ficam em itálico."
+      - name: fotos_abertura
+        label: Fotos da abertura (trocam sozinhas)
+        type: image
+        list: true
+      - name: fotos_carrossel
+        label: Fotos da faixa que passa sozinha
+        type: image
+        list: true
+      - { name: sobre_titulo, label: Apresentação (título), type: string, description: "Palavras entre *asteriscos* ficam em itálico." }
+      - { name: sobre_texto, label: Apresentação (texto), type: text }
+      - { name: quartos_aviso, label: Frase acima dos quartos, type: string }
+      - name: quartos
+        label: Quartos
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome do quarto, type: string, required: true }
+          - name: fotos
+            label: Fotos
+            type: image
+            list: true
+          - { name: hospedes, label: Até quantos hóspedes, type: number }
+          - { name: area, label: Tamanho (m²), type: number }
+          - { name: texto, label: Descrição, type: text }
+      - { name: no_hotel_titulo, label: "\"No hotel\" (título)", type: string, description: "Palavras entre *asteriscos* ficam em itálico." }
+      - name: no_hotel
+        label: No hotel (restaurante, piscina, eventos…)
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string, required: true }
+          - { name: texto, label: Texto, type: text }
+          - name: fotos
+            label: Fotos
+            type: image
+            list: true
+          - { name: link_salas, label: Link do botão (opcional), type: string }
+      - name: galeria
+        label: Galeria de fotos
+        type: image
+        list: true
+      - { name: foto_tour, label: "Foto do bloco \"Conheça cada detalhe\"", type: image }
+      - { name: tour_360, label: Link do tour 360° (se tiver), type: string }
+      - { name: endereco, label: Endereço, type: text }
+      - { name: bairro_texto, label: Frase sobre o bairro, type: string }
+      - { name: foto_mapa, label: Foto ao lado do mapa, type: image }
+      - { name: telefone, label: Telefone do hotel, type: string, description: "Ex.: (86) 3214-9252. Deixe vazio para não mostrar." }
+      - { name: geo, type: string, hidden: true }
+      - { name: desbravador, type: boolean, hidden: true }
+
+  - name: ofertas
+    label: Ofertas e pacotes
+    type: file
+    path: conteudo/ofertas.json
+    list: true
+    fields:
+      - { name: titulo, label: Nome do pacote, type: string, required: true }
+      - name: hotel
+        label: Hotel
+        type: select
+        required: true
+        options:
+          values:
+          - { value: arrey-boutique-hotel, label: "Arrey Boutique Hotel, Barra Grande" }
+          - { value: arrey-beach-hotel, label: "Arrey Beach Hotel, Parnaíba" }
+          - { value: arrey-rio-poty-hotel, label: "Arrey Rio Poty Hotel, Luís Correia" }
+          - { value: arrey-gran-hotel, label: "Arrey Gran Hotel, Teresina" }
+          - { value: arrey-executive-hotel, label: "Arrey Executive Hotel, Teresina" }
+          - { value: arrey-formula-hotel, label: "Arrey Fórmula Hotel, Teresina" }
+          - { value: arrey-express-hotel, label: "Arrey Express Hotel, Teresina" }
+          - { value: arrey-express-hotel-piracuruca, label: "Arrey Express Hotel, Piracuruca" }
+          - { value: arrey-express-hotel-picos, label: "Arrey Express Hotel, Picos" }
+          - { value: arrey-formula-hotel-itaueira, label: "Arrey Fórmula Hotel, Itaueira" }
+          - { value: arrey-formula-hotel-urucui, label: "Arrey Fórmula Hotel, Uruçuí" }
+      - { name: foto, label: Foto, type: image }
+      - { name: link, label: Link da página do pacote, type: string, description: "Vazio: o cartão leva para a página do hotel." }
+      - { name: categoria, label: Etiqueta (ex. Celebração), type: string }
+      - { name: descricao, label: Frase curta (aparece na página do hotel), type: string }
+      - { name: inicial, label: Mostrar na página inicial, type: boolean, default: false }
+      - { name: ativa, label: Oferta no ar, type: boolean, default: true }
+      - { name: foto_base, type: string, hidden: true }
+      - { name: hd, type: string, hidden: true }
+
+  - name: rede
+    label: Página inicial (abertura)
+    type: file
+    path: conteudo/rede.json
+    list: true
+    fields:
+      - { name: nome, label: Hotel, type: string, readonly: true }
+      - { name: cidade, label: Cidade, type: string, readonly: true }
+      - { name: frase, label: Frase grande, type: string }
+      - { name: foto, label: Foto da abertura, type: image }
+      - { name: end, label: Endereço (aparece no mapa), type: string }
+      - { name: id, type: string, hidden: true }
+      - { name: cor, type: string, hidden: true }
+      - { name: logo, type: string, hidden: true }
+      - { name: link, type: string, hidden: true }
+      - { name: q, type: string, hidden: true }
+      - { name: desb, type: string, hidden: true }
+      - { name: mini, type: string, hidden: true }
+      - { name: foto_base, type: string, hidden: true }
+      - { name: hd, type: string, hidden: true }
+      - { name: geo, type: number, list: true, hidden: true }
