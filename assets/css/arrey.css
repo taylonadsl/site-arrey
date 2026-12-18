@@ -233,3 +233,8 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 .abre .texto{transition:color .5s}
 .sol .abre .texto{text-shadow:0 2px 18px #7a300066}
 .abre:before{content:'';position:absolute;z-index:1;inset:0 0 auto;height:170px;background:linear-gradient(#8a3600,#a8480099 45%,transparent);opacity:0;transition:opacity .8s;pointer-events:none}.sol .abre:before{opacity:1}
+/* Abertura: sem a logo do hotel, com o nome maior */
+.abre .quem img{display:none}.abre .quem{min-height:0;gap:0}
+.abre .quem b{font-size:clamp(30px,2.6vw,42px);line-height:1.08;letter-spacing:-.01em}
+.abre .quem span span{display:block;margin-top:4px;font-size:clamp(18px,1.3vw,22px)}
+@media(max-width:780px){.abre .quem b{font-size:clamp(26px,7.4vw,32px)}.abre .quem span span{font-size:17px}}
