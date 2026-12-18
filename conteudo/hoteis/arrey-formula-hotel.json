@@ -1,0 +1,127 @@
+{
+  "nome": "Arrey Fórmula Hotel",
+  "cidade": "Teresina",
+  "titulo": "A melhor\n*localização.*",
+  "fotos_abertura": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg"
+  ],
+  "fotos_carrossel": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin2.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin2.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin2.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg"
+  ],
+  "sobre_titulo": "Conforto para *trabalho ou lazer*",
+  "sobre_texto": "São 117 apartamentos no bairro Ilhotas, em Teresina, com piscina ao ar livre e café da manhã incluído na diária.",
+  "quartos_aviso": "Os apartamentos têm TV a cabo, ar-condicionado, frigobar, cama box e banheiro privativo.",
+  "quartos": [
+    {
+      "nome": "Superior Single Queen",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen5.png"
+      ],
+      "hospedes": 1,
+      "area": 37,
+      "texto": "Cama queen só para você."
+    },
+    {
+      "nome": "Double Twin",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin3.png"
+      ],
+      "hospedes": 2,
+      "area": 37,
+      "texto": "Duas camas de solteiro."
+    },
+    {
+      "nome": "Triple Queen + Twin",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin5.png"
+      ],
+      "hospedes": 3,
+      "area": 37,
+      "texto": "Uma cama de casal e uma de solteiro."
+    },
+    {
+      "nome": "Triple Twin",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin34png.png"
+      ],
+      "hospedes": 3,
+      "area": 37,
+      "texto": "Três camas de solteiro."
+    }
+  ],
+  "no_hotel_titulo": "Uma pausa *ao ar livre*",
+  "no_hotel": [
+    {
+      "nome": "Piscina",
+      "texto": "Área de lazer ao ar livre, com piscina e espaço para relaxar.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Café da manhã",
+      "texto": "Variado e incluído na diária.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Auditório",
+      "texto": "Até 50 pessoas, para reuniões, treinamentos e aulas de pós-graduação.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-evento.jpg"
+      ],
+      "link_salas": "../../eventos/index.html"
+    }
+  ],
+  "galeria": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-evento.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png"
+  ],
+  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+  "tour_360": "",
+  "endereco": "R. José Olímpio de Melo, 3330, Ilhotas\nTeresina – PI, 64014-063",
+  "bairro_texto": "No bairro Ilhotas, em Teresina.",
+  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
+  "telefone": "(86) 3223-7100",
+  "geo": "-5.088304,-42.794564",
+  "desbravador": false
+}

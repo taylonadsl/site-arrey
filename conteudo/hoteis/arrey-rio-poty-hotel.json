@@ -1,0 +1,116 @@
+{
+  "nome": "Arrey Rio Poty Hotel",
+  "cidade": "Luís Correia",
+  "titulo": "O litoral como\n*você nunca viu.*",
+  "fotos_abertura": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-rio-poty.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer2.jpg"
+  ],
+  "fotos_carrossel": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-rio-poty.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer2.jpg"
+  ],
+  "sobre_titulo": "Perto do mar, *cheio de histórias*",
+  "sobre_texto": "O primeiro hotel de Luís Correia fica próximo ao mar, com acesso rápido às praias de Atalaia e Coqueiro.",
+  "quartos_aviso": "Os apartamentos têm varanda, frigobar, TV, Wi-Fi e ar-condicionado.",
+  "quartos": [
+    {
+      "nome": "Single ou Casal",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/12/single1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/12/single2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/12/single3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/12/single4.jpg"
+      ],
+      "hospedes": 2,
+      "area": 33,
+      "texto": "Cama de casal e varanda, em um apartamento amplo."
+    },
+    {
+      "nome": "Superior Triplo",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin4.jpg"
+      ],
+      "hospedes": 3,
+      "area": 23,
+      "texto": "Uma cama de casal e uma de solteiro, com vista para a piscina e o jardim."
+    },
+    {
+      "nome": "Superior Twin",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin3.jpg"
+      ],
+      "hospedes": 4,
+      "area": 33,
+      "texto": "Uma cama de casal e duas de solteiro, com vista para a piscina."
+    }
+  ],
+  "no_hotel_titulo": "Sol, piscina e *dias sem pressa*",
+  "no_hotel": [
+    {
+      "nome": "Piscinas",
+      "texto": "Piscinas adulto e infantil, cercadas por área arborizada e espaço para banho de sol.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer4.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Para toda a família",
+      "texto": "Bar, academia, sala de jogos e playground.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer4.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Café da manhã",
+      "texto": "Variado, para começar o dia de praia. Para eventos, há alimentação personalizada.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-gstronomia.jpg"
+      ],
+      "link_salas": ""
+    }
+  ],
+  "galeria": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-rio-poty.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-queen-twin1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-rio-poty-Superior-qrd-queen-twin1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/12/single3.jpg"
+  ],
+  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
+  "tour_360": "https://kuula.co/share/collection/7MFD4?logo=1&info=0&logosize=130&fs=1&vr=1&zoom=1&initload=0&thumbs=1&inst=pt",
+  "endereco": "R. dos Magistrados, 2350, Atalaia\nLuís Correia – PI, 64220-000",
+  "bairro_texto": "Próximo ao mar, perto das praias de Atalaia e Coqueiro.",
+  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-rio-poty.png",
+  "telefone": "(86) 99570-2550",
+  "geo": "-2.886505,-41.64036",
+  "desbravador": false
+}

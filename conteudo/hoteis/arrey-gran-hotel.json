@@ -1,0 +1,199 @@
+{
+  "nome": "Arrey Gran Hotel",
+  "cidade": "Teresina",
+  "titulo": "Gastronomia\n*única.*",
+  "fotos_abertura": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-gran-hotel-resturante-barcelona.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense.jpg"
+  ],
+  "fotos_carrossel": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense2.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense3.png"
+  ],
+  "sobre_titulo": "Um hotel *completo* em Teresina",
+  "sobre_texto": "Suítes, o Restaurante Barcelona, piscina coberta, academia 24 horas e um centro de eventos no mesmo endereço.",
+  "quartos_aviso": "Todas as acomodações têm Wi-Fi.",
+  "quartos": [
+    {
+      "nome": "Suíte Senses",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense4.jpg"
+      ],
+      "hospedes": 3,
+      "area": 45,
+      "texto": "Sala de estar com sofá-cama, quarto com cama de casal e varanda."
+    },
+    {
+      "nome": "Suíte Essence",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense5.png"
+      ],
+      "hospedes": 2,
+      "area": 34,
+      "texto": "Enxoval premium, banheiro espaçoso e varanda privativa."
+    },
+    {
+      "nome": "Suíte Senses Confort",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort5.png"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Cama de casal, TV Smart, mesa de trabalho e frigobar abastecido."
+    },
+    {
+      "nome": "Apartamento Senses",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses5.png"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Cama de casal, TV Smart, secador e mesa de trabalho."
+    },
+    {
+      "nome": "Luxo Casal",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal5.png"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Cama de casal, mesa de trabalho e frigobar abastecido."
+    },
+    {
+      "nome": "Triplo Casal",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo5.png"
+      ],
+      "hospedes": 3,
+      "area": 21,
+      "texto": "Uma cama de casal e uma de solteiro."
+    },
+    {
+      "nome": "Triplo Solteiro",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-triplo-solteiro5.png"
+      ],
+      "hospedes": 3,
+      "area": 21,
+      "texto": "Três camas de solteiro, TV e mesa de trabalho."
+    },
+    {
+      "nome": "Duplo Solteiro",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro1.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro2.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro3.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro4.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-duplo-solteiro5.png"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Duas camas de solteiro e frigobar abastecido."
+    }
+  ],
+  "no_hotel_titulo": "Gastronomia, pausa *e bons encontros*",
+  "no_hotel": [
+    {
+      "nome": "Restaurante Barcelona",
+      "texto": "Café da manhã, almoço e jantar. No American Bar, drinks e petiscos.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia4.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia6.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Academia e piscina",
+      "texto": "Academia aberta 24 horas e piscina coberta para os hóspedes.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-academia1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-academia2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-academia3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-academia4.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Espaço Sense",
+      "texto": "Um ambiente tranquilo, bom para trabalhar e se concentrar.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense3.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Centro de Eventos",
+      "texto": "Salas com internet, som e iluminação, para até 1.500 pessoas.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-salao.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-evento.jpg"
+      ],
+      "link_salas": "../../eventos/index.html"
+    }
+  ],
+  "galeria": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-gran-hotel-resturante-barcelona.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sense1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-essense1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-suite-senses-confort1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apartamento-senses1.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-gran-hotel-apt-luxo-casal1.png"
+  ],
+  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",
+  "tour_360": "",
+  "endereco": "R. Jaime da Silveira, 433, São Cristóvão\nTeresina – PI, 64056-030",
+  "bairro_texto": "No bairro São Cristóvão, em Teresina.",
+  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-gran-hotel-resturante-barcelona.png",
+  "telefone": "(86) 3214-9252",
+  "geo": "-5.0786838,-42.7720425",
+  "desbravador": false
+}

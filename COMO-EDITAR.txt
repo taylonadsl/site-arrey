@@ -1,0 +1,25 @@
+COMO EDITAR O SITE ARREY HOTELS (painel Pages CMS)
+
+Entrar
+1. Abra https://app.pagescms.org e entre com a conta do GitHub.
+2. Escolha o repositório "site-arrey".
+
+O que dá para editar
+- Páginas dos hotéis: frase da abertura, fotos, quartos, "No hotel", galeria, endereço, telefone.
+- Ofertas e pacotes: criar, editar, tirar do ar e escolher se aparece na página inicial.
+- Página inicial (abertura): frase e foto de cada hotel.
+
+Dicas de texto
+- Palavras entre *asteriscos* ficam em itálico.
+- Enter pula linha (nos campos de texto grandes).
+
+Fotos
+- Envie fotos em JPG, de preferência com até 1600 px de largura e menos de 1 MB.
+- As fotos enviadas ficam na pasta assets/fotos/enviadas.
+
+Depois de salvar
+- O site se atualiza sozinho em 1 a 3 minutos.
+- Se não aparecer, abra o site em uma aba anônima.
+
+Não edite pelo painel
+- As páginas do Arrey Beach e do Arrey Boutique (são feitas de outro jeito).

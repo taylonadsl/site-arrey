@@ -1,0 +1,105 @@
+{
+  "nome": "Arrey Fórmula Hotel",
+  "cidade": "Itaueira",
+  "titulo": "Conforto\n*e praticidade.*",
+  "fotos_abertura": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
+  ],
+  "fotos_carrossel": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo3.jpg"
+  ],
+  "sobre_titulo": "Hospitalidade para *toda viagem*",
+  "sobre_texto": "Recepção acolhedora e apartamentos amplos e bem equipados, para quem viaja a trabalho ou a lazer.",
+  "quartos_aviso": "Todos os apartamentos têm Wi-Fi, ar-condicionado, TV, frigobar, telefone, cama box e banheiro privativo.",
+  "quartos": [
+    {
+      "nome": "Casal ou Single",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal4.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal5.jpg"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Cama de casal."
+    },
+    {
+      "nome": "Duplo",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg"
+      ],
+      "hospedes": 2,
+      "area": 21,
+      "texto": "Duas camas de solteiro."
+    },
+    {
+      "nome": "Triplo",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo3.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo4.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo5.jpg"
+      ],
+      "hospedes": 3,
+      "area": 21,
+      "texto": "Três camas de solteiro."
+    }
+  ],
+  "no_hotel_titulo": "Bom dia, *boa viagem*",
+  "no_hotel": [
+    {
+      "nome": "Café da manhã",
+      "texto": "Tapioca, cuscuz, frutas e pães para começar o dia.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Apartamentos amplos",
+      "texto": "Cama box, ar-condicionado e frigobar em todos.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg"
+      ],
+      "link_salas": ""
+    }
+  ],
+  "galeria": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg"
+  ],
+  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
+  "tour_360": "",
+  "endereco": "Rodovia PI-140, Km 100, 1152, Alto Sereno\nItaueira – PI, 64820-000",
+  "bairro_texto": "Na Rodovia PI-140.",
+  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
+  "telefone": "(86) 99969-0024",
+  "geo": "-7.59727,-43.032237",
+  "desbravador": true
+}

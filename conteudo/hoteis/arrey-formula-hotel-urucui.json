@@ -1,0 +1,98 @@
+{
+  "nome": "Arrey Fórmula Hotel",
+  "cidade": "Uruçuí",
+  "titulo": "Localização\n*estratégica.*",
+  "fotos_abertura": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-urucui.png"
+  ],
+  "fotos_carrossel": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-urucui.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-eventos.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/evento-arrey-urucui.webp"
+  ],
+  "sobre_titulo": "No principal *polo agrícola* do Piauí",
+  "sobre_texto": "Próximo ao centro de Uruçuí, em uma das principais avenidas da cidade, com acesso fácil às vias da região.",
+  "quartos_aviso": "Os apartamentos têm Wi-Fi, TV Smart, frigobar e mesa de trabalho.",
+  "quartos": [
+    {
+      "nome": "Casal",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal3.jpg"
+      ],
+      "hospedes": 2,
+      "area": 19,
+      "texto": "Cama de casal, TV Smart, frigobar e mesa de trabalho."
+    },
+    {
+      "nome": "Duplo",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo1.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo2.jpg"
+      ],
+      "hospedes": 2,
+      "area": 19,
+      "texto": "Duas camas de solteiro, ar-condicionado e mesa de trabalho."
+    }
+  ],
+  "no_hotel_titulo": "Piscina, churrasco *e boa conversa*",
+  "no_hotel": [
+    {
+      "nome": "Lazer",
+      "texto": "Piscina ao ar livre, espaço coberto e churrasqueira.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Café da manhã",
+      "texto": "Incluído na diária dos apartamentos.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-2.jpg",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-urucui.png"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Eventos",
+      "texto": "Espaço para reuniões, treinamentos, workshops e eventos educacionais.",
+      "fotos": [
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-eventos.png",
+        "https://arreyhotels.com.br/wp-content/uploads/2025/11/evento-arrey-urucui.webp"
+      ],
+      "link_salas": "../../eventos/index.html"
+    }
+  ],
+  "galeria": [
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-urucui.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal3.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-eventos.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-duplo2.jpg"
+  ],
+  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png",
+  "tour_360": "",
+  "endereco": "Av. Boa Safra, s/n, Quadra L, Lote 01\nUruçuí – PI, 64860-000",
+  "bairro_texto": "Próximo ao centro da cidade.",
+  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-1.jpg",
+  "telefone": "(86) 99414-7139",
+  "geo": "-7.287791,-44.504473",
+  "desbravador": true
+}

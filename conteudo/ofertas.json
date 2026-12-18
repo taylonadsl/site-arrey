@@ -1,0 +1,47 @@
+[
+  {
+    "titulo": "Pacote Noivas",
+    "hotel": "arrey-beach-hotel",
+    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach2.jpg",
+    "link": "https://arreyhotels.com.br/oferta/pacote-noivas/",
+    "categoria": "Celebração",
+    "descricao": "Consulte as condições do pacote antes de reservar.",
+    "inicial": true,
+    "ativa": true,
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach2.jpg"
+  },
+  {
+    "titulo": "Pacote Romântico",
+    "hotel": "arrey-boutique-hotel",
+    "foto": "assets/midia/boutique-varanda.jpg",
+    "link": "https://arreyhotels.com.br/oferta/pacote-romantico-2/",
+    "categoria": "Celebração",
+    "descricao": "Consulte as condições do pacote antes de reservar.",
+    "inicial": true,
+    "ativa": true,
+    "foto_base": "assets/midia/boutique-varanda.jpg"
+  },
+  {
+    "titulo": "Pacote de aniversário",
+    "hotel": "arrey-boutique-hotel",
+    "foto": "assets/midia/boutique-piscina.jpg",
+    "link": "https://arreyhotels.com.br/oferta/pacote-de-aniversario/",
+    "categoria": "Celebração",
+    "descricao": "Consulte as condições do pacote antes de reservar.",
+    "inicial": true,
+    "ativa": true,
+    "foto_base": "assets/midia/boutique-piscina.jpg"
+  },
+  {
+    "titulo": "Pacote Romântico",
+    "hotel": "arrey-gran-hotel",
+    "foto": "assets/fotos/gran-quarto.jpg",
+    "link": "https://arreyhotels.com.br/oferta/pacote-romantico-arrey-gran-hotel/",
+    "categoria": "Celebração",
+    "descricao": "A oferta do Arrey Gran Hotel para casais.",
+    "inicial": false,
+    "ativa": true,
+    "foto_base": "assets/fotos/gran-quarto.jpg",
+    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg"
+  }
+]
