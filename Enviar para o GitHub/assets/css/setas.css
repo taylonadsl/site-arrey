@@ -1,0 +1,13 @@
+/* Setas das faixas que passam para o lado */
+.comsetas{position:relative;min-width:0}
+.seta{display:grid;place-items:center;padding:0;border:0;cursor:pointer;touch-action:manipulation}.seta svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.comsetas>.seta{position:absolute;z-index:5;top:var(--y,50%);width:48px;height:48px;margin-top:-24px;border-radius:50%;background:#fff;color:var(--noite,var(--ink));box-shadow:0 4px 18px #04174a57;transition:opacity .3s,scale .25s,visibility .3s}
+.comsetas>.seta:not(.fim){opacity:1!important}
+.comsetas>.vem{left:-10px}.comsetas>.vai{right:-10px}.comsetas>.seta:active{scale:.9}.comsetas>.fim{opacity:0;visibility:hidden;scale:.7}
+.seta:focus-visible{outline:3px solid #00aeef;outline-offset:2px}
+.comindice{position:relative;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);background:#0000002e;color:#fff}.comindice .indice{background:none}.comindice>.seta{display:none}
+.comindice.corre{grid-template-columns:48px minmax(0,1fr) 48px}.comindice.corre>.seta{display:grid;height:70px;background:none;color:inherit}.comindice.corre>.seta:active{background:#ffffff2e}.comindice.corre .indice{padding-right:0}
+.sol .comindice{background:#00000026}.sol .abre .comindice .indice{background:none}
+@media(hover:hover){.comsetas>.seta:not(.fim):hover{scale:1.08}.comindice.corre>.seta:hover{background:#ffffff24}}
+/* Filtros: os quatro cabem na tela, sem precisar arrastar */
+@media(max-width:780px){.filtros{margin-inline:0;padding-inline:0;gap:6px;overflow:visible}.filtros button{flex:1 1 auto;padding:0 8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}}
