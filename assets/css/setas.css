@@ -7,7 +7,7 @@
 .seta:focus-visible{outline:3px solid #00aeef;outline-offset:2px}
 .comindice{position:relative;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);background:#0000002e;color:#fff}.comindice .indice{background:none}.comindice>.seta{display:none}
 .comindice.corre{grid-template-columns:48px minmax(0,1fr) 48px}.comindice.corre>.seta{display:grid;height:70px;background:none;color:inherit}.comindice.corre>.seta:active{background:#ffffff2e}.comindice.corre .indice{padding-right:0}
-.sol .comindice{background:#ffffff24;color:#071f55}.sol .abre .comindice .indice{background:none}
+.sol .comindice{background:#00000026}.sol .abre .comindice .indice{background:none}
 @media(hover:hover){.comsetas>.seta:not(.fim):hover{scale:1.08}.comindice.corre>.seta:hover{background:#ffffff24}}
 /* Filtros: os quatro cabem na tela, sem precisar arrastar */
 @media(max-width:780px){.filtros{margin-inline:0;padding-inline:0;gap:6px;overflow:visible}.filtros button{flex:1 1 auto;padding:0 8px;font-size:clamp(14px,4.1vw,17px);white-space:nowrap}}

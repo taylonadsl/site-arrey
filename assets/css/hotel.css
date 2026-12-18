@@ -436,6 +436,3 @@ h1{font-size:clamp(60px,7.2vw,126px)}
 .frame img{transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
 /* Celular: os quartos passam para o lado, em vez de uma página muito comprida */
 @media(max-width:780px){#rooms,#rooms.tres,#rooms.pares{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -5.6%;padding:0 5.6%;scroll-padding:0 5.6%}#rooms::-webkit-scrollbar{display:none}#rooms .room:nth-child(n){flex:0 0 82%;scroll-snap-align:start}#rooms .room:nth-child(n) img{aspect-ratio:4/4.4}#rooms .room .link{margin-top:auto}}
-/* Rio Poty: sobre o laranja, letras escuras */
-[data-claro] .btn,[data-claro] .mobile{color:var(--ink)}[data-claro] .btn:hover{background:var(--ink);color:#fff}
-[data-claro] header.scrolled{color:var(--ink)}[data-claro] header.scrolled img{filter:brightness(0)}
