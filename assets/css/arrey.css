@@ -238,3 +238,8 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 .abre .quem b{font-size:clamp(30px,2.6vw,42px);line-height:1.08;letter-spacing:-.01em}
 .abre .quem span span{display:block;margin-top:4px;font-size:clamp(18px,1.3vw,22px)}
 @media(max-width:780px){.abre .quem b{font-size:clamp(26px,7.4vw,32px)}.abre .quem span span{font-size:17px}}
+/* Abertura: botão "Conhecer o hotel" na cor do hotel, mais escura; muda junto com o hotel */
+.abre .acoes .ver{position:relative;overflow:hidden;isolation:isolate;background:color-mix(in srgb,var(--c) 64%,#000);color:#fff;box-shadow:0 10px 26px -10px color-mix(in srgb,var(--c) 40%,#000),inset 0 0 0 1px #ffffff1f;transition:background 1.1s var(--curva),color .3s,box-shadow 1.1s var(--curva),translate .3s var(--curva)}
+.abre .acoes .ver:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff40 50%,transparent 70%);translate:-120% 0;transition:translate .8s var(--curva)}
+.abre .acoes .ver:hover{background:color-mix(in srgb,var(--c) 48%,#000);color:#fff;translate:0 -2px}.abre .acoes .ver:hover:after{translate:120% 0}
+@media(prefers-reduced-motion:no-preference){.abre .acoes .ver:after{animation:brilho 5.5s 2s var(--curva) infinite}@keyframes brilho{0%,72%{translate:-120% 0}100%{translate:120% 0}}}
