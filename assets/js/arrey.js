@@ -35,7 +35,7 @@ if(abre){
   if(mao){parou=true;abre.classList.add('parou')}
   at=(k+H.length)%H.length;const h=H[at];abre.style.setProperty('--c',h.cor);document.body.classList.toggle('sol',h.cor==='#fe7f17');
   bot.forEach((b,i)=>b.setAttribute('aria-current',i===at));const b=bot[at],p=b.parentNode;p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:calmo?'auto':'smooth'});
-  const i=document.createElement('img');i.alt=h.nome+', '+h.cidade;i.className='on';i.src=h.foto;nitida(i,h.hd);fotos.append(i);
+  const i=document.createElement('img');i.alt=h.nome+', '+h.cidade;i.className='on';i.src=h.foto;i.style.objectPosition=h.foco||'';nitida(i,h.hd);fotos.append(i);
   if(!calmo){i.animate([{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,easing:'cubic-bezier(.16,1,.3,1)'});
    all('.texto>:not(.frase)',abre).forEach((e,n)=>e.animate([{translate:'-70px 0',opacity:0},{translate:'0 0',opacity:1}],{duration:900,delay:120+n*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}
   setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===i)fotos.firstChild.remove()},1400);

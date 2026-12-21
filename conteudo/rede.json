@@ -5,7 +5,7 @@
     "cidade": "Barra Grande",
     "cor": "#a23c17",
     "frase": "Onde o tempo desacelera",
-    "foto": "assets/fotos/boutique-piscina.jpg",
+    "foto": "hotel/arrey-boutique-hotel/midia/foto-04.jpg",
     "logo": "assets/logos/arrey-boutique-hotel.png",
     "link": "hotel/arrey-boutique-hotel/index.html",
     "q": "19511",
@@ -16,7 +16,7 @@
       -41.4124939
     ],
     "end": "Rua Francisco Paulino da Silva, 439, Cajueiro da Praia – PI, 64222-000",
-    "foto_base": "assets/fotos/boutique-piscina.jpg"
+    "foto_base": "hotel/arrey-boutique-hotel/midia/foto-04.jpg"
   },
   {
     "id": "arrey-beach-hotel",
@@ -24,19 +24,18 @@
     "cidade": "Parnaíba",
     "cor": "#1b756d",
     "frase": "O refúgio perfeito!",
-    "foto": "assets/fotos/arrey-beach-hotel.jpg",
+    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach5.jpg",
     "logo": "assets/logos/arrey-beach-hotel.png",
     "link": "hotel/arrey-beach-hotel/index.html",
     "q": "5755",
     "desb": null,
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-beach-drink.jpg",
     "mini": "assets/fotos/arrey-beach-hotel.jpg",
     "geo": [
       -2.899892,
       -41.690707
     ],
     "end": "BR 343, s/n, Reis Veloso, Parnaíba – PI, 64204-260",
-    "foto_base": "assets/fotos/arrey-beach-hotel.jpg"
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach5.jpg"
   },
   {
     "id": "arrey-rio-poty-hotel",
@@ -44,19 +43,18 @@
     "cidade": "Luís Correia",
     "cor": "#fe7f17",
     "frase": "O litoral como você nunca viu",
-    "foto": "assets/fotos/poty-arcos.jpg",
+    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg",
     "logo": "assets/logos/arrey-rio-poty-hotel.png",
     "link": "hotel/arrey-rio-poty-hotel/index.html",
     "q": "19003",
     "desb": null,
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/hotel-arrey-quem-somos.png",
     "mini": "assets/fotos/arrey-rio-poty-hotel.jpg",
     "geo": [
       -2.886505,
       -41.64036
     ],
     "end": "R. dos Magistrados, 2350, Atalaia, Luís Correia – PI, 64220-000",
-    "foto_base": "assets/fotos/poty-arcos.jpg"
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg"
   },
   {
     "id": "arrey-gran-hotel",
@@ -84,19 +82,19 @@
     "cidade": "Teresina",
     "cor": "#36409a",
     "frase": "A escolha inteligente",
-    "foto": "assets/fotos/arrey-executive-hotel.jpg",
+    "foto": "assets/fotos/enviadas/executive-por-do-sol.jpg",
     "logo": "assets/logos/arrey-executive-hotel.png",
     "link": "hotel/arrey-executive-hotel/index.html",
     "q": "5528",
     "desb": null,
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-localizacao.jpg",
     "mini": "assets/fotos/arrey-executive-hotel.jpg",
     "geo": [
       -5.086904,
       -42.794565
     ],
     "end": "R. Regeneração, 469, Ilhotas, Teresina – PI, 64001-690",
-    "foto_base": "assets/fotos/arrey-executive-hotel.jpg"
+    "foto_base": "assets/fotos/enviadas/executive-por-do-sol.jpg",
+    "foco": "50% 50%"
   },
   {
     "id": "arrey-formula-hotel",
@@ -104,19 +102,18 @@
     "cidade": "Teresina",
     "cor": "#4e4e4e",
     "frase": "A melhor localização",
-    "foto": "assets/fotos/formula-fachada.jpg",
+    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-pq.png",
     "logo": "assets/logos/arrey-formula-hotel.png",
     "link": "hotel/arrey-formula-hotel/index.html",
     "q": "5527",
     "desb": null,
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg",
     "mini": "assets/fotos/formula-fachada.jpg",
     "geo": [
       -5.088304,
       -42.794564
     ],
     "end": "R. José Olímpio de Melo, 3330, Ilhotas, Teresina – PI, 64014-063",
-    "foto_base": "assets/fotos/formula-fachada.jpg"
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-pq.png"
   },
   {
     "id": "arrey-express-hotel",
@@ -144,7 +141,7 @@
     "cidade": "Piracuruca",
     "cor": "#006494",
     "frase": "Praticidade e conforto",
-    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
+    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-Piracuruca-mobile.png",
     "logo": "assets/logos/arrey-express-hotel-piracuruca.png",
     "link": "hotel/arrey-express-hotel-piracuruca/index.html",
     "q": "19510",
@@ -155,7 +152,7 @@
       -41.723206
     ],
     "end": "Rodovia BR-343, s/n, Piracuruca – PI, 64240-000",
-    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png"
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-Piracuruca-mobile.png"
   },
   {
     "id": "arrey-express-hotel-picos",
