@@ -82,7 +82,7 @@
     "cidade": "Teresina",
     "cor": "#36409a",
     "frase": "A escolha inteligente",
-    "foto": "assets/fotos/enviadas/executive-por-do-sol.jpg",
+    "foto": "assets/fotos/enviadas/executive-entrada.jpg",
     "logo": "assets/logos/arrey-executive-hotel.png",
     "link": "hotel/arrey-executive-hotel/index.html",
     "q": "5528",
@@ -93,8 +93,7 @@
       -42.794565
     ],
     "end": "R. Regeneração, 469, Ilhotas, Teresina – PI, 64001-690",
-    "foto_base": "assets/fotos/enviadas/executive-por-do-sol.jpg",
-    "foco": "50% 50%"
+    "foto_base": "assets/fotos/enviadas/executive-entrada.jpg"
   },
   {
     "id": "arrey-formula-hotel",

@@ -243,3 +243,7 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 .abre .acoes .ver:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff40 50%,transparent 70%);translate:-120% 0;transition:translate .8s var(--curva)}
 .abre .acoes .ver:hover{background:color-mix(in srgb,var(--c) 48%,#000);color:#fff;translate:0 -2px}.abre .acoes .ver:hover:after{translate:120% 0}
 @media(prefers-reduced-motion:no-preference){.abre .acoes .ver:after{animation:brilho 5.5s 2s var(--curva) infinite}@keyframes brilho{0%,72%{translate:-120% 0}100%{translate:120% 0}}}
+
+/* Foto em pé na abertura (tela larga): desce de cima para baixo enquanto o hotel está na tela */
+@media (min-width:781px){.casa .fotos img.alta{object-position:50% 0%}
+@media(prefers-reduced-motion:no-preference){.casa .fotos img.alta.on{animation:respira 9s cubic-bezier(.2,.6,.3,1) both,desceA 7s ease-in-out .4s both}@keyframes desceA{from{object-position:50% 0%}to{object-position:50% 100%}}}}
