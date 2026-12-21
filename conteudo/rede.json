@@ -16,10 +16,7 @@
       -41.4124939
     ],
     "end": "Rua Francisco Paulino da Silva, 439, Cajueiro da Praia – PI, 64222-000",
-    "foto_base": "assets/fotos/boutique-piscina.jpg",
-    "fotos": [],
-    "video": "hotel/arrey-boutique-hotel/midia/abertura.mp4",
-    "video_celular": "hotel/arrey-boutique-hotel/midia/abertura-celular.mp4"
+    "foto_base": "assets/fotos/boutique-piscina.jpg"
   },
   {
     "id": "arrey-beach-hotel",
@@ -39,14 +36,7 @@
       -41.690707
     ],
     "end": "BR 343, s/n, Reis Veloso, Parnaíba – PI, 64204-260",
-    "foto_base": "assets/fotos/arrey-beach-hotel.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach5.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-beach2.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach4.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-beach-hotel.jpg"
   },
   {
     "id": "arrey-rio-poty-hotel",
@@ -66,14 +56,7 @@
       -41.64036
     ],
     "end": "R. dos Magistrados, 2350, Atalaia, Luís Correia – PI, 64220-000",
-    "foto_base": "assets/fotos/poty-arcos.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-rio-poty.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-lazer1.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-poty-fachada.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/poty-arcos.jpg"
   },
   {
     "id": "arrey-gran-hotel",
@@ -93,14 +76,7 @@
       -42.7720425
     ],
     "end": "R. Jaime da Silveira, 433, São Cristóvão, Teresina – PI, 64056-030",
-    "foto_base": "assets/fotos/gran-restaurante.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-gran-hotel-resturante-barcelona.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/gran-restaurante.jpg"
   },
   {
     "id": "arrey-executive-hotel",
@@ -120,14 +96,7 @@
       -42.794565
     ],
     "end": "R. Regeneração, 469, Ilhotas, Teresina – PI, 64001-690",
-    "foto_base": "assets/fotos/arrey-executive-hotel.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-executive-teresona.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer1.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen1.png"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-executive-hotel.jpg"
   },
   {
     "id": "arrey-formula-hotel",
@@ -147,14 +116,7 @@
       -42.794564
     ],
     "end": "R. José Olímpio de Melo, 3330, Ilhotas, Teresina – PI, 64014-063",
-    "foto_base": "assets/fotos/formula-fachada.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/formula-fachada.jpg"
   },
   {
     "id": "arrey-express-hotel",
@@ -174,14 +136,7 @@
       -42.7638847
     ],
     "end": "Av. João XXIII, 3800, Jóquei, Teresina – PI, 64049-010",
-    "foto_base": "assets/fotos/arrey-express-hotel.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-Express-hotel-teresina.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-cafe.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/12/superior-express1.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-express-hotel.jpg"
   },
   {
     "id": "arrey-express-hotel-piracuruca",
@@ -200,14 +155,7 @@
       -41.723206
     ],
     "end": "Rodovia BR-343, s/n, Piracuruca – PI, 64240-000",
-    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal1.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png"
   },
   {
     "id": "arrey-express-hotel-picos",
@@ -227,14 +175,7 @@
       -41.4884678
     ],
     "end": "Av. Severo Eulálio, 259-305, Canto da Várzea, Picos – PI, 64600-000",
-    "foto_base": "assets/fotos/arrey-express-hotel-picos.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico1.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-express-hotel-picos.jpg"
   },
   {
     "id": "arrey-formula-hotel-itaueira",
@@ -254,14 +195,7 @@
       -43.032237
     ],
     "end": "Rodovia PI-140, Km 100, 1152, Alto Sereno, Itaueira – PI, 64820-000",
-    "foto_base": "assets/fotos/arrey-formula-hotel-itaueira.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-formula-hotel-itaueira.jpg"
   },
   {
     "id": "arrey-formula-hotel-urucui",
@@ -281,13 +215,6 @@
       -44.504473
     ],
     "end": "Av. Boa Safra, s/n, Quadra L, Lote 01, Uruçuí – PI, 64860-000",
-    "foto_base": "assets/fotos/arrey-formula-hotel-urucui.jpg",
-    "fotos": [
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-urucui-lazer.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-urucui.png",
-      "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-urucui-casal1.jpg"
-    ],
-    "video": "",
-    "video_celular": ""
+    "foto_base": "assets/fotos/arrey-formula-hotel-urucui.jpg"
   }
 ]
