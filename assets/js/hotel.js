@@ -19,7 +19,7 @@ const abertura=H.hero,TROCA=6500;
 (()=>{
  const caixa=$('#slides'),prontas=[];let atual=-1;
  const mostra=k=>{prontas.forEach((im,j)=>{im.classList.toggle('sai',j===atual&&j!==k);im.classList.toggle('on',j===k)});atual=k};
- abertura.forEach(n=>{const im=new Image();im.alt='';im.onload=()=>{prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0))};im.src=media(n);caixa.append(im)});
+ abertura.forEach(n=>{const im=new Image();im.alt='';im.onload=()=>{if(im.naturalHeight>im.naturalWidth*1.05)im.classList.add('alta');prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0))};im.src=media(n);caixa.append(im)});
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(prontas.length>1&&!document.hidden&&scrollY<innerHeight)mostra((atual+1)%prontas.length)},TROCA);
 })();
 const tour=H.tour;
