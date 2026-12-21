@@ -57,6 +57,16 @@
       "link_salas": ""
     },
     {
+      "nome": "Espaço fitness",
+      "texto": "Academia nova e climatizada, com esteiras, leg press, estações de musculação e pesos livres.",
+      "fotos": [
+        "assets/fotos/enviadas/urucui-espaco-fitness-1.jpg",
+        "assets/fotos/enviadas/urucui-espaco-fitness-2.jpg",
+        "assets/fotos/enviadas/urucui-espaco-fitness-3.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
       "nome": "Café da manhã",
       "texto": "Incluído na diária dos apartamentos.",
       "fotos": [
