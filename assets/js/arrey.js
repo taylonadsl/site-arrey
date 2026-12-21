@@ -29,18 +29,29 @@ if(abre){
  // Frase de uma linha: o nome do hotel desce junto, sem deixar buraco
  const folga=()=>{const q=$('.quem',abre),f=$('.frase',abre),c=f.firstElementChild;q.style.transform=c?`translateY(${Math.max(0,f.clientHeight-c.offsetHeight)}px)`:''};addEventListener('resize',folga);document.fonts?.ready.then(folga);
  const T=7000,fotos=$('.fotos',abre),bot=all('.indice button'),frase=$('.frase'),nome=$('.quem b'),cid=$('.quem span span'),logo=$('.quem img'),ver=$('.acoes .ver'),res=$('.acoes .res');
- let at=0,rel,parou=calmo;abre.style.setProperty('--t',T+'ms');abre.classList.toggle('parou',parou);
+ let at=0,rel,sub,parou=calmo;const P=4500,nomeF=f=>String(f||'').split('/').pop().replace(/\.\w+$/,'').toLowerCase();
+ // fotos do hotel no carrossel: a principal e as do painel, sem repetir
+ const lista=h=>{const L=[h.foto],vistos=new Set([nomeF(h.foto),nomeF(h.hd)]);(h.fotos||[]).forEach(f=>{const n=nomeF(f);if(f&&!vistos.has(n)){vistos.add(n);L.push(f)}});return L.slice(0,5)};
+ function poe(src,hd,alt,primeira){const i=document.createElement('img');i.alt=alt;i.className='on';i.src=src;if(hd)nitida(i,hd);fotos.append(i);
+  if(!calmo)i.animate(primeira?[{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0)'}]:[{opacity:0},{opacity:1}],{duration:primeira?1300:1600,easing:'cubic-bezier(.16,1,.3,1)'});
+  setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===i)fotos.firstChild.remove()},1700)}abre.style.setProperty('--t',T+'ms');abre.classList.toggle('parou',parou);
  const carrega=h=>{const i=new Image();i.src=h.foto;if(h.hd&&grande()){const j=new Image();j.src=h.hd}};
  function vai(k,mao){
   if(mao){parou=true;abre.classList.add('parou')}
   at=(k+H.length)%H.length;const h=H[at];abre.style.setProperty('--c',h.cor);document.body.classList.toggle('sol',h.cor==='#fe7f17');
   bot.forEach((b,i)=>b.setAttribute('aria-current',i===at));const b=bot[at],p=b.parentNode;p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:calmo?'auto':'smooth'});
-  const i=document.createElement('img');i.alt=h.nome+', '+h.cidade;i.className='on';i.src=h.foto;nitida(i,h.hd);fotos.append(i);
-  if(!calmo){i.animate([{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,easing:'cubic-bezier(.16,1,.3,1)'});
+  const vid=h.video&&!calmo?(innerWidth<=780&&h.video_celular?h.video_celular:h.video):'';
+  const L=vid?[h.foto]:lista(h),Tt=vid?Math.max(T,14000):Math.max(T,L.length*P);abre.style.setProperty('--t',Tt+'ms');clearInterval(sub);
+  if(vid){// hotel com vídeo: o vídeo passa no lugar das fotos
+   const v=document.createElement('video');v.className='on';v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.setAttribute('playsinline','');v.poster=h.foto;v.src=vid;fotos.append(v);v.play?.().catch(()=>{});
+   v.animate([{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0 0 0 0)'}],{duration:1300,easing:'cubic-bezier(.16,1,.3,1)'});
+   setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===v)fotos.firstChild.remove()},1700)}
+  else poe(L[0],h.hd,h.nome+', '+h.cidade,true);L.slice(1).forEach(f=>{const x=new Image();x.src=f});
+  if(!calmo&&L.length>1){let n=0;sub=setInterval(()=>{if(document.hidden)return;n=(n+1)%L.length;poe(L[n],'',h.nome+', '+h.cidade,false)},P)}
+  if(!calmo){
    all('.texto>:not(.frase)',abre).forEach((e,n)=>e.animate([{translate:'-70px 0',opacity:0},{translate:'0 0',opacity:1}],{duration:900,delay:120+n*70,easing:'cubic-bezier(.16,1,.3,1)',fill:'backwards'}))}
-  setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===i)fotos.firstChild.remove()},1400);
   escreve(frase,h.frase);folga();nome.textContent=h.nome;cid.textContent=h.cidade+', Piauí';logo.style.display='';logo.hidden=false;logo.alt='';logo.src=h.logo;ver.href=h.link;res.dataset.hotel=h.id;
-  carrega(H[(at+1)%H.length]);clearTimeout(rel);if(!parou)rel=setTimeout(function g(){document.hidden||scrollY>innerHeight?rel=setTimeout(g,1500):vai(at+1)},T)}
+  carrega(H[(at+1)%H.length]);clearTimeout(rel);if(!parou)rel=setTimeout(function g(){document.hidden||scrollY>innerHeight?rel=setTimeout(g,1500):vai(at+1)},Tt)}
  bot.forEach((b,i)=>b.onclick=()=>vai(i,1));vai(0);
  let tx;abre.addEventListener('touchstart',e=>tx=e.target.closest('.indice')?null:e.touches[0].clientX,{passive:true});abre.addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)vai(at+(d<0?1:-1),1)});
  res.onclick=e=>{e.preventDefault();const s=$('#hotel-sel');s.value=res.dataset.hotel;s.dispatchEvent(new Event('change'));$('.reserva').scrollIntoView({block:'center'});$('.chega').focus({preventScroll:true})};
