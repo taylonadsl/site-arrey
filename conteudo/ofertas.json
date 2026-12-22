@@ -2,35 +2,35 @@
   {
     "titulo": "Pacote Noivas",
     "hotel": "arrey-beach-hotel",
-    "foto": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach2.jpg",
+    "foto": "assets/fotos/pacotes/pacote-noivas.jpg",
     "link": "https://arreyhotels.com.br/oferta/pacote-noivas/",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/beach2.jpg"
+    "foto_base": "assets/fotos/pacotes/pacote-noivas.jpg"
   },
   {
     "titulo": "Pacote Romântico",
     "hotel": "arrey-boutique-hotel",
-    "foto": "assets/midia/boutique-varanda.jpg",
+    "foto": "assets/fotos/pacotes/pacote-romantico.jpg",
     "link": "https://arreyhotels.com.br/oferta/pacote-romantico-2/",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/midia/boutique-varanda.jpg"
+    "foto_base": "assets/fotos/pacotes/pacote-romantico.jpg"
   },
   {
     "titulo": "Pacote de aniversário",
     "hotel": "arrey-boutique-hotel",
-    "foto": "assets/midia/boutique-piscina.jpg",
+    "foto": "assets/fotos/pacotes/pacote-aniversario.jpg",
     "link": "https://arreyhotels.com.br/oferta/pacote-de-aniversario/",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/midia/boutique-piscina.jpg"
+    "foto_base": "assets/fotos/pacotes/pacote-aniversario.jpg"
   },
   {
     "titulo": "Pacote Romântico",
