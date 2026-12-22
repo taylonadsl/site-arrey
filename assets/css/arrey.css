@@ -247,3 +247,7 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 /* Foto em pé na abertura (tela larga): desce de cima para baixo enquanto o hotel está na tela */
 @media (min-width:781px){.casa .fotos img.alta{object-position:50% 0%}
 @media(prefers-reduced-motion:no-preference){.casa .fotos img.alta.on{animation:respira 9s cubic-bezier(.2,.6,.3,1) both,desceA 7s ease-in-out .4s both}@keyframes desceA{from{object-position:50% 0%}to{object-position:50% 100%}}}}
+
+/* WhatsApp em cima da Manu (atendimento Asksuite), como no site antigo */
+.zap{bottom:112px}
+@media(max-width:780px){.zap{bottom:100px}}

@@ -64,7 +64,7 @@ const lq=$('.leque');if(lq){const it=all('article',lq);const liga=x=>it.forEach(
  all('.filtros button').forEach(b=>b.onclick=()=>{all('.filtros button').forEach(x=>x.setAttribute('aria-pressed',x===b));const r=b.dataset.r;it.forEach(a=>a.hidden=r!=='todos'&&a.dataset.r!==r);lq.scrollTo({left:0});liga(it.find(a=>!a.hidden))});}
 
 // No celular, o WhatsApp some enquanto há campos ou a abertura na tela, para não cobrir nada
-const zap=$('.zap');if(zap&&innerWidth<=780){const vis=new Set(),iz=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));zap.classList.toggle('some',vis.size>0)});all('.abre,.reserva,.ficha,.pe').forEach(x=>iz.observe(x))}
+const zap=$('.zap');if(false){const vis=new Set(),iz=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));zap.classList.toggle('some',vis.size>0)});all('.abre,.reserva,.ficha,.pe').forEach(x=>iz.observe(x))}
 
 // Vídeo só toca quando aparece
 const v=$('.indica video');if(v&&!calmo)new IntersectionObserver(e=>e.at(-1).isIntersecting?v.play().catch(()=>{}):v.pause(),{rootMargin:'150px'}).observe(v);
