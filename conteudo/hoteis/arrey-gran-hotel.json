@@ -1,12 +1,11 @@
 {
   "nome": "Arrey Gran Hotel",
   "cidade": "Teresina",
-  "titulo": "Gastronomia\n*única.*",
+  "titulo": "Conforto em\n*grande estilo.*",
   "fotos_abertura": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-gran-hotel-resturante-barcelona.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-espaco-sense.jpg"
+    "assets/fotos/hoteis/arrey-gran-hotel/suite-sense-confort-1.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-4.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-1.jpg"
   ],
   "fotos_carrossel": [
     "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
