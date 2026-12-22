@@ -13,13 +13,13 @@
   {
     "titulo": "Pacote Romântico",
     "hotel": "arrey-boutique-hotel",
-    "foto": "assets/fotos/pacotes/pacote-romantico.jpg",
+    "foto": "assets/fotos/pacotes/romantico-cartao.jpg",
     "link": "oferta/pacote-romantico-2/index.html",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/fotos/pacotes/pacote-romantico.jpg"
+    "foto_base": "assets/fotos/pacotes/romantico-cartao.jpg"
   },
   {
     "titulo": "Pacote de aniversário",
