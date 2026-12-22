@@ -251,3 +251,5 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 /* WhatsApp em cima da Manu (atendimento Asksuite), como no site antigo */
 .zap{bottom:112px}
 @media(max-width:780px){.zap{bottom:100px}}
+/* Botão "Conhecer o hotel" troca de cor junto com o hotel, sem atraso */
+.abre .acoes .ver{transition:color .3s,translate .3s var(--curva)}
