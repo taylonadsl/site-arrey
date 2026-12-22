@@ -2372,7 +2372,7 @@ const experiences=[
  ['Spa','Massagens e tratamentos faciais e corporais.',[80,69,68,61]],
  ['Piscina','Entre um mergulho e outro, descanse nas espreguiçadeiras e aproveite o dia sem pressa.',['al2','al1','81','101','100','82','83','102','75','103','77'],null,true],
  ['Sala fitness','Para quem gosta de manter os treinos também durante a viagem.',['ft2','ft1','ft3','72'],null,true],
- ['Celebrações','Um espaço para coquetéis e celebrações intimistas. Converse com a equipe sobre seu evento.',['ev1','ev2','63'],['Falar com a central',msg('Olá! Gostaria de informações sobre celebrações e eventos no Arrey Boutique.')]]
+ ['Eventos','Um espaço para coquetéis e celebrações intimistas. Converse com a equipe sobre seu evento.',['ev1','ev2','63'],['Falar com a central',msg('Olá! Gostaria de informações sobre celebrações e eventos no Arrey Boutique.')]]
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;

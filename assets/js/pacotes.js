@@ -12,7 +12,7 @@
    return `<article class="pk" id="pacote-${esc(o.slug)}"><div class="pk-foto"><img loading="lazy" src="${esc(url(o.foto_pacote||o.foto))}" alt="${esc(o.titulo)}"></div><div class="pk-txt">
    <h3>${esc(o.titulo)}</h3>${o.subtitulo?`<p class="pk-sub">${esc(o.subtitulo)}</p>`:''}${String(o.texto||'').split(/\n+/).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join('')}
    ${(o.inclui||[]).length?`<h4>O pacote inclui</h4><ul class="pk-inc">${o.inclui.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
-   ${(o.precos||[]).length?`<div class="pk-precos">${o.precos.map(p=>`<div><span>${esc(p.nome)}</span><b>${esc(p.valor)}</b>${p.detalhe?`<p>${esc(p.detalhe)}</p>`:''}</div>`).join('')}</div>`:''}
+   ${(o.precos||[]).length?`<div class="pk-precos">${o.precos.map(p=>`<div><span>${esc(p.nome)}</span>${p.valor?`<b>${esc(p.valor)}</b>`:''}${p.detalhe?`<p>${esc(p.detalhe)}</p>`:''}</div>`).join('')}</div>`:''}
    ${(o.condicoes||[]).length?`<ul class="pk-cond">${o.condicoes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
    <a class="pk-bt" href="https://wa.me/5586999961090?text=${msg}" target="_blank" rel="noopener">Reservar pelo WhatsApp</a></div></article>`};
   const s=document.createElement('section');s.id='pacotes';s.className='wrap pacotes';s.style.setProperty('--pk',COR);

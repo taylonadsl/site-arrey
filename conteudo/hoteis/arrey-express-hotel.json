@@ -11,15 +11,15 @@
     "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/recepcao-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-autoatendimento.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-fachada.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/superior-dbl-twin-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/recepcao-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/superior-tpl-queen-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-3.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/recepcao-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/superior-dbl-twin-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/recepcao-3.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-4.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel/restaurante-3.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/superior-tpl-queen-1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-fachada.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-Express-hotel-teresina.png",
+    "assets/fotos/hoteis/arrey-express-hotel/recepcao-4.jpg"
   ],
   "sobre_titulo": "Acomodação prática, *como você precisa*",
   "sobre_texto": "São 170 acomodações próximas à BR-343 e aos principais acessos de Teresina, com estacionamento privativo e um mall de serviços no térreo.",
@@ -77,11 +77,8 @@
       "texto": "Todos os dias, das 6h às 10h, com frutas frescas, pães e pratos da culinária local.",
       "fotos": [
         "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-1.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-2.jpg",
         "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-3.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-4.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel/restaurante-4.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel/restaurante-1.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel/restaurante-4.jpg"
       ],
       "link_salas": ""
     },
@@ -97,35 +94,19 @@
         "assets/fotos/hoteis/arrey-express-hotel/restaurante-2.jpg"
       ],
       "link_salas": ""
-    },
-    {
-      "nome": "Autoatendimento",
-      "texto": "Snacks, bebidas e itens essenciais para a estadia.",
-      "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-autoatendimento.png"
-      ],
-      "link_salas": ""
-    },
-    {
-      "nome": "Estacionamento e serviços",
-      "texto": "Estacionamento privativo e um mall de serviços no térreo.",
-      "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-fachada.jpg"
-      ],
-      "link_salas": ""
     }
   ],
   "galeria": [
-    "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/superior-dbl-twin-1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-autoatendimento.png",
+    "assets/fotos/hoteis/arrey-express-hotel/recepcao-3.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/superior-tpl-queen-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-express-hotel-fachada.jpg",
     "assets/fotos/hoteis/arrey-express-hotel/superior-tpl-twin-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel/superior-dbl-twin-2.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel/restaurante-4.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel/recepcao-4.jpg"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/Arrey-Express-hotel-teresina.png",
   "tour_360": "",

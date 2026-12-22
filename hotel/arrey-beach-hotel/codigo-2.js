@@ -68,7 +68,7 @@ $('#hamb').onclick=()=>{panel('Menu',all('nav a').map(a=>'<a class="row" href="'
 const scrollHeader=()=>$('header').classList.toggle('scrolled',scrollY>60);
 addEventListener('scroll',scrollHeader);scrollHeader();
 // Abertura: fotos que se alternam. Só entram na sequência depois de carregadas.
-const abertura=['drink','lazer1','local1','lazer3'],TROCA=6500;
+const abertura=['lazer2','lz2','lazer1','drink'],TROCA=6500;
 (()=>{
  const caixa=$('#slides'),prontas=[];let atual=-1;
  const mostra=k=>{prontas.forEach((im,j)=>{im.classList.toggle('sai',j===atual&&j!==k);im.classList.toggle('on',j===k)});atual=k};
@@ -120,8 +120,8 @@ rooms.forEach(([title,pics,cabe,desc])=>{
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 const experiences=[
- ['Lazer','Piscina, arena de areia, sala fitness, sala de jogos e playground, para adultos e crianças.',['lz2','lz3','lz1','lazer1','lazer2','lazer3','lazer4','lazer5'],null,true],
- ['Café da manhã regional','Tapiocas feitas na hora, frutas frescas e iguarias locais.',['cf1','cf2','cafe1','cafe2','cafe3'],null,true],
+ ['Lazer','Piscina, arena de areia, sala fitness, sala de jogos e playground, para adultos e crianças.',['lz2','lz3','lz1','lazer1','lazer2','lazer4','lazer5'],null,true],
+ ['Café da manhã regional','Tapiocas feitas na hora, frutas frescas e iguarias locais.',['cf1','cf2','cafe2','cafe3'],null,true],
  ['Auditório','Espaço para até 70 pessoas, para reuniões corporativas, treinamentos e aulas de pós-graduação.',['evento'],['Falar sobre seu evento',msg('Olá! Gostaria de informações sobre eventos no auditório do Arrey Beach Hotel.')]]
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{

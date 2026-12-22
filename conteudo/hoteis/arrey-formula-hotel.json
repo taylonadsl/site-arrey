@@ -11,15 +11,15 @@
     "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-2.jpg",
-    "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-3.jpg",
-    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-1.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-1.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-1.jpg",
-    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-1.jpg",
-    "assets/fotos/hoteis/arrey-formula-hotel/recepcao-1.jpg",
     "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-2.jpg",
-    "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-2.jpg"
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg"
   ],
   "sobre_titulo": "Conforto para *trabalho ou lazer*",
   "sobre_texto": "São 117 apartamentos no bairro Ilhotas, em Teresina, com piscina ao ar livre e café da manhã incluído na diária.",
@@ -103,26 +103,13 @@
       "link_salas": ""
     },
     {
-      "nome": "Recepção e convivência",
-      "texto": "Recepção acolhedora e espaços para relaxar.",
-      "fotos": [
-        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-1.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-3.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-2.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-3.jpg"
-      ],
-      "link_salas": ""
-    },
-    {
       "nome": "Auditório",
       "texto": "Até 50 pessoas, para reuniões, treinamentos e aulas de pós-graduação.",
       "fotos": [
         "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-3.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-2.jpg",
-        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-1.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-2.jpg"
       ],
-      "link_salas": "../../eventos/index.html"
+      "link_salas": "https://wa.me/5586999961090?text=Ol%C3%A1%21%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20audit%C3%B3rio%20do%20Arrey%20F%C3%B3rmula%20Hotel%2C%20em%20Teresina."
     }
   ],
   "galeria": [

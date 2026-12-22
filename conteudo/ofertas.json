@@ -20,16 +20,7 @@
       "Espumante",
       "Estacionamento"
     ],
-    "precos": [
-      {
-        "nome": "Suíte",
-        "valor": "R$ 700,00"
-      },
-      {
-        "nome": "Luxo Casal",
-        "valor": "R$ 500,00"
-      }
-    ],
+    "precos": [],
     "condicoes": []
   },
   {
@@ -50,14 +41,9 @@
       "Espumante gelado",
       "Tábua de frios para dois",
       "Luzes decorativas e velas artificiais",
-      "4 fotos estilo polaroid e 2 fotos 10×15 cm"
+      "Fotos polaroid"
     ],
-    "precos": [
-      {
-        "nome": "Valor do pacote",
-        "valor": "R$ 280,00"
-      }
-    ],
+    "precos": [],
     "condicoes": [
       "Pagamento integral antecipado para confirmar a reserva.",
       "Disponível somente com reserva antecipada e sujeito à disponibilidade."
@@ -79,17 +65,12 @@
     "texto": "Um aniversário para lembrar, com quem você ama, em Barra Grande. O quarto é decorado para a comemoração.",
     "inclui": [
       "Mini bolo para marcar a data",
-      "4 fotos estilo polaroid e 2 fotos 10×15 cm",
+      "Fotos polaroid",
       "Luzes eletrônicas piscantes, para o clima de festa",
       "Pétalas sintéticas para decorar o quarto",
       "Velas eletrônicas"
     ],
-    "precos": [
-      {
-        "nome": "Valor do pacote",
-        "valor": "R$ 280,00"
-      }
-    ],
+    "precos": [],
     "condicoes": [
       "Pagamento integral antecipado para confirmar a reserva.",
       "Disponível somente com reserva antecipada e sujeito à disponibilidade."
@@ -114,17 +95,14 @@
     "precos": [
       {
         "nome": "Pacote Roma",
-        "valor": "R$ 1.160,00",
         "detalhe": "Suíte, decoração temática, morangos com chocolate, espumante ou bebida sem álcool, café da manhã no quarto, estacionamento e late check-out até 16h."
       },
       {
         "nome": "Pacote Viena",
-        "valor": "R$ 1.460,00",
         "detalhe": "Tudo do Pacote Roma, mais chocolates finos, espumante, vinho ou drink à escolha e almoço ou jantar no quarto."
       },
       {
         "nome": "Pacote Paris",
-        "valor": "R$ 1.760,00",
         "detalhe": "Tudo do Pacote Viena, mais recepção especial, um mimo, buquê de flores, tábua de frios e estacionamento gratuito."
       }
     ],

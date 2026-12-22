@@ -10,18 +10,14 @@
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg"
   ],
   "fotos_carrossel": [
-    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/fachada-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal1.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-cafe.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-duplo1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/area-de-lazer-1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal3.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/fachada-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca2.jpg"
+    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal3.jpg"
   ],
   "sobre_titulo": "Uma boa parada *na BR-343*",
   "sobre_texto": "Às margens da rodovia e perto do Parque Nacional de Sete Cidades, para quem viaja a trabalho ou a lazer.",
@@ -77,41 +73,8 @@
     }
   ],
   "no_hotel_titulo": "Sabor da terra, *pausa na estrada*",
-  "no_hotel": [
-    {
-      "nome": "Café da manhã",
-      "texto": "Frutas, pães, bolos, sucos naturais e pratos nordestinos, como tapioca e cuscuz.",
-      "fotos": [
-        "assets/fotos/hoteis/arrey-express-hotel-piracuruca/cafe-da-manha-1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-cafe.jpg"
-      ],
-      "link_salas": ""
-    },
-    {
-      "nome": "Estrutura",
-      "texto": "Um hotel prático e confortável, à beira da BR-343.",
-      "fotos": [
-        "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-2.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-piracuruca/area-de-lazer-1.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-piracuruca/fachada-1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png"
-      ],
-      "link_salas": ""
-    },
-    {
-      "nome": "Sete Cidades",
-      "texto": "O Parque Nacional de Sete Cidades fica por perto.",
-      "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg"
-      ],
-      "link_salas": ""
-    }
-  ],
+  "no_hotel": [],
   "galeria": [
-    "assets/fotos/hoteis/arrey-express-hotel-piracuruca/cafe-da-manha-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-duplo1.jpg",
