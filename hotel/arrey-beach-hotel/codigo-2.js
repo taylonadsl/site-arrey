@@ -1,5 +1,32 @@
 /* FOTOS: cada nome aponta para uma imagem do site oficial. Para trocar uma foto, troque só o endereço. */
 const pictures={
+ luxo1:"../../assets/fotos/hoteis/arrey-beach-hotel/luxury-triplo-1.jpg",
+ luxo4:"../../assets/fotos/hoteis/arrey-beach-hotel/luxury-triplo-4.jpg",
+ luxo3:"../../assets/fotos/hoteis/arrey-beach-hotel/luxury-triplo-3.jpg",
+ luxo2:"../../assets/fotos/hoteis/arrey-beach-hotel/luxury-triplo-2.jpg",
+ suite3:"../../assets/fotos/hoteis/arrey-beach-hotel/suite-3.jpg",
+ suite2:"../../assets/fotos/hoteis/arrey-beach-hotel/suite-2.jpg",
+ suite4:"../../assets/fotos/hoteis/arrey-beach-hotel/suite-4.jpg",
+ suite1:"../../assets/fotos/hoteis/arrey-beach-hotel/suite-1.jpg",
+ suite5:"../../assets/fotos/hoteis/arrey-beach-hotel/suite-5.jpg",
+ qt1:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-triplo-quenn-twin-1.jpg",
+ qt3:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-triplo-quenn-twin-3.jpg",
+ qt2:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-triplo-quenn-twin-2.jpg",
+ sgl1:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-1.jpg",
+ sgl5:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-5.jpg",
+ sgl4:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-4.jpg",
+ sgl3:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-3.jpg",
+ sgl2:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-2.jpg",
+ sgl6:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-single-6.jpg",
+ tw1:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-twin-1.jpg",
+ tw2:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-twin-2.jpg",
+ tw3:"../../assets/fotos/hoteis/arrey-beach-hotel/superior-twin-3.jpg",
+ lz2:"../../assets/fotos/hoteis/arrey-beach-hotel/area-de-lazer-2.jpg",
+ lz3:"../../assets/fotos/hoteis/arrey-beach-hotel/area-de-lazer-3.jpg",
+ lz1:"../../assets/fotos/hoteis/arrey-beach-hotel/area-de-lazer-1.jpg",
+ cf1:"../../assets/fotos/hoteis/arrey-beach-hotel/cafe-da-manha-1.jpg",
+ cf2:"../../assets/fotos/hoteis/arrey-beach-hotel/cafe-da-manha-2.jpg",
+ rc1:"../../assets/fotos/hoteis/arrey-beach-hotel/recepcao-1.jpg",
  drink:"https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-beach-drink.jpg",
  lazer1:"https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-beach2.jpg",
  lazer2:"https://arreyhotels.com.br/wp-content/uploads/2025/11/beach5.jpg",
@@ -80,11 +107,11 @@ function viewer(list,i,label){
 document.addEventListener('keydown',e=>{if($('.viewer')&&['ArrowLeft','ArrowRight'].includes(e.key))all('.viewer button')[+(e.key==='ArrowRight')].click()});
 // Nome, fotos, hóspedes, texto
 const rooms=[
- ['Luxo TPL',['tpl1','tpl2'],3,'Três camas de solteiro, varanda e vista para a piscina.'],
- ['Superior TPL Queen + Twin',['queen1','queen2','queen3','queen4','banheiro'],3,'Uma cama queen e uma de solteiro, com vista para o pátio.'],
- ['Superior Single',['single1','single2','single3','banheiro'],1,'Cama de casal só para você, varanda e vista para o pátio.'],
- ['Superior Twin',['twin','banheiro'],2,'Um quarto para dois, com vista para o pátio.'],
- ['Superior TPL',['tpl3','tpl1','tpl2','banheiro'],3,'Três camas de solteiro, com vista para o pátio.']
+ ['Luxo TPL',['luxo1','luxo4','luxo3','luxo2'],3,'Três camas de solteiro, varanda e vista para a piscina.'],
+ ['Suíte',['suite3','suite2','suite4','suite1','suite5'],2,'Cama de casal, sala com sofá e decoração com o artesanato da região.'],
+ ['Superior TPL Queen + Twin',['qt1','qt3','qt2'],3,'Uma cama queen e uma de solteiro, com vista para o pátio.'],
+ ['Superior Single',['sgl1','sgl5','sgl4','sgl3','sgl2','sgl6'],1,'Cama de casal só para você, varanda e vista para o pátio.'],
+ ['Superior Twin',['tw1','tw2','tw3'],2,'Um quarto para dois, com vista para o pátio.']
 ];
 rooms.forEach(([title,pics,cabe,desc])=>{
  const el=document.createElement('article');el.className='room';
@@ -93,8 +120,8 @@ rooms.forEach(([title,pics,cabe,desc])=>{
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 const experiences=[
- ['Lazer','Piscina, arena de areia, sala fitness, sala de jogos e playground, para adultos e crianças.',['lazer1','lazer2','lazer3','lazer4','lazer5'],null,true],
- ['Café da manhã regional','Tapiocas feitas na hora, frutas frescas e iguarias locais.',['cafe1','cafe2','cafe3'],null,true],
+ ['Lazer','Piscina, arena de areia, sala fitness, sala de jogos e playground, para adultos e crianças.',['lz2','lz3','lz1','lazer1','lazer2','lazer3','lazer4','lazer5'],null,true],
+ ['Café da manhã regional','Tapiocas feitas na hora, frutas frescas e iguarias locais.',['cf1','cf2','cafe1','cafe2','cafe3'],null,true],
  ['Auditório','Espaço para até 70 pessoas, para reuniões corporativas, treinamentos e aulas de pós-graduação.',['evento'],['Falar sobre seu evento',msg('Olá! Gostaria de informações sobre eventos no auditório do Arrey Beach Hotel.')]]
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
@@ -105,7 +132,7 @@ experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  minis.forEach((b,k)=>b.onclick=()=>{select(k);if(innerWidth<=780)viewer(pics,k,name)});
  el.ontoggle=()=>{if(el.open)select()};if(!i)select();$('#accordion').append(el)
 });
-const photos=['lazer1','cafe1','tpl1','drink','lazer3','local2','lazer4','queen1','cafe3','lazer5']; // a 1ª e a 4ª aparecem em destaque
+const photos=['lz2','cf1','luxo1','drink','suite3','lz3','sgl1','qt1','cf2','tw1']; // a 1ª e a 4ª aparecem em destaque
 const focos={}; // enquadramento na grade, ex.: {lazer1:'50% 80%'}
 photos.forEach((n,i)=>{const b=document.createElement('button');b.innerHTML='<img loading="lazy" style="object-position:'+(focos[n]||'50% 50%')+'" src="'+media(n)+'" alt="Ampliar foto '+(i+1)+' do hotel">';b.onclick=()=>viewer(photos,i,'Arrey Beach');$('#photos').append(b)});
 // Horário aproximado pelo ângulo horário solar e equação do tempo, UTC−3.

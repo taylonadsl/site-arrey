@@ -7,17 +7,14 @@
     "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
   ],
   "fotos_carrossel": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo3.jpg"
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-2.jpg"
   ],
   "sobre_titulo": "Hospitalidade para *toda viagem*",
   "sobre_texto": "Recepção acolhedora e apartamentos amplos e bem equipados, para quem viaja a trabalho ou a lazer.",
@@ -26,11 +23,10 @@
     {
       "nome": "Casal ou Single",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal4.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal5.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-2.jpg"
       ],
       "hospedes": 2,
       "area": 21,
@@ -39,9 +35,9 @@
     {
       "nome": "Duplo",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-1.jpg"
       ],
       "hospedes": 2,
       "area": 21,
@@ -50,11 +46,9 @@
     {
       "nome": "Triplo",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo4.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo5.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-3.jpg"
       ],
       "hospedes": 3,
       "area": 21,
@@ -67,6 +61,8 @@
       "nome": "Café da manhã",
       "texto": "Tapioca, cuscuz, frutas e pães para começar o dia.",
       "fotos": [
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-2.jpg",
         "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
       ],
       "link_salas": ""
@@ -75,24 +71,34 @@
       "nome": "Apartamentos amplos",
       "texto": "Cama box, ar-condicionado e frigobar em todos.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-1.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Recepção",
+      "texto": "Atendimento acolhedor desde a chegada.",
+      "fotos": [
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-2.jpg"
       ],
       "link_salas": ""
     }
   ],
   "galeria": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-itaueira-mobile.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-casal3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-duplo3.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Itaueira-triplo2.jpg"
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-triplo-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-2.jpg",
+    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-itaueira.png",
   "tour_360": "",

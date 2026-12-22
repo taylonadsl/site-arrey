@@ -6,18 +6,17 @@
     "assets/fotos/enviadas/executive-entrada.jpg"
   ],
   "fotos_carrossel": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-twin2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen3.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen4.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen3.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-twin3.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sala-barcelona.webp",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/sala-sevilha.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-localizacao.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-executive-teresona.jpg"
+    "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-2.jpg"
   ],
   "sobre_titulo": "Perto dos negócios, *longe da pressa*",
   "sobre_texto": "São 86 apartamentos próximos ao centro administrativo e aos principais polos comerciais de Teresina.",
@@ -26,10 +25,9 @@
     {
       "nome": "Vivaz Single Queen",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen3.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen4.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen5.png"
+        "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-3.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-2.jpg"
       ],
       "hospedes": 1,
       "area": 37,
@@ -38,11 +36,10 @@
     {
       "nome": "Superior Double Queen",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen1.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen3.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen4.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen5.png"
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-2.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-3.jpg"
       ],
       "hospedes": 2,
       "area": 37,
@@ -51,8 +48,9 @@
     {
       "nome": "Superior Double Twin",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-twin2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-twin3.png"
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-2.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-3.jpg"
       ],
       "hospedes": 2,
       "area": 37,
@@ -65,11 +63,20 @@
       "nome": "Piscina e convivência",
       "texto": "Piscina, área de convivência e sala fitness espaçosa.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer4.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer5.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-3.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-4.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Espaço fitness",
+      "texto": "Sala fitness equipada para manter o treino durante a viagem.",
+      "fotos": [
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-2.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-1.jpg"
       ],
       "link_salas": ""
     },
@@ -77,7 +84,9 @@
       "nome": "Gastronomia",
       "texto": "Café da manhã variado todos os dias e opções à la carte de segunda a sexta.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-gastronomia.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3.jpg"
       ],
       "link_salas": ""
     },
@@ -85,25 +94,38 @@
       "nome": "Centro de Eventos",
       "texto": "Quatro salas, em formato auditório, U, escolar, espinha de peixe ou banquete.",
       "fotos": [
+        "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-3.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-2.jpg",
         "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-eventos.jpg",
         "https://arreyhotels.com.br/wp-content/uploads/2025/11/sala-barcelona.webp",
         "https://arreyhotels.com.br/wp-content/uploads/2025/11/sala-madrid.jpg",
         "https://arreyhotels.com.br/wp-content/uploads/2025/11/sala-sevilha.jpg"
       ],
       "link_salas": "../../eventos/index.html"
+    },
+    {
+      "nome": "Recepção",
+      "texto": "Atendimento 24 horas e um ambiente acolhedor para quem chega.",
+      "fotos": [
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-1.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-2.jpg"
+      ],
+      "link_salas": ""
     }
   ],
   "galeria": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-localizacao.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-executive-teresona.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-queen1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-executive-hotel-superior-dbl-twin2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-gastronomia.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen3.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-executive-hotel-lazer2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Express-Hotel-vivaz-queen4.png"
+    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-2.jpg"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-executive-teresona.jpg",
   "tour_360": "",

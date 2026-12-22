@@ -2357,9 +2357,9 @@ function viewer(list,i,label){
 }
 document.addEventListener('keydown',e=>{if($('.viewer')&&['ArrowLeft','ArrowRight'].includes(e.key))all('.viewer button')[+(e.key==='ArrowRight')].click()});
 const rooms=[
- ['Luxo Varanda Lounge',[43,45,44],'Uma varanda com espaço para sentar a dois e aproveitar a brisa. Na suíte, cama king e lençóis de 300 fios.'],
- ['Luxo Varanda da Piscina',[99,56,57],'Da varanda privativa, poucos passos separam a cama king de um mergulho na piscina.'],
- ['Superior',[48,49,50,51,52],'Uma banheira para relaxar depois da praia, cafeteira e cama king com lençóis de 300 fios.']
+ ['Luxo Varanda Lounge',['lg3','lg4','lg1','lg6','lg7','lg2','lg5'],'Uma varanda com espaço para sentar a dois e aproveitar a brisa. Na suíte, cama king e lençóis de 300 fios.'],
+ ['Luxo Varanda da Piscina',['pc1','pc2','pc4','pc3'],'Da varanda privativa, poucos passos separam a cama king de um mergulho na piscina.'],
+ ['Superior',['sp2','sp4','sp1','sp3'],'Uma banheira para relaxar depois da praia, cafeteira e cama king com lençóis de 300 fios.']
 ];
 rooms.forEach(([title,pics,desc],i)=>{
  const el=document.createElement('article');el.className='room';
@@ -2368,11 +2368,11 @@ rooms.forEach(([title,pics,desc],i)=>{
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 const experiences=[
- ['Gastronomia','Conheça nosso rooftop Vista GastroBar.',[84,96,65,97,92,98],['Ver cardápio','https://drive.google.com/file/d/1Nr9U11pHKqQS1tgxq5JAJSLb5ICumrxR/view?usp=drive_link'],true],
+ ['Gastronomia','Conheça nosso rooftop Vista GastroBar.',['rt3','rt2','rt11','rt4','rt5','rt6','rt8','rt9','rt10','rt7','cm1','84','96','65'],['Ver cardápio','https://drive.google.com/file/d/1Nr9U11pHKqQS1tgxq5JAJSLb5ICumrxR/view?usp=drive_link'],true],
  ['Spa','Massagens e tratamentos faciais e corporais.',[80,69,68,61]],
- ['Piscina','Entre um mergulho e outro, descanse nas espreguiçadeiras e aproveite o dia sem pressa.',[81,101,100,82,83,102,75,103,77],null,true],
- ['Sala fitness','Para quem gosta de manter os treinos também durante a viagem.',[72]],
- ['Celebrações','Um espaço para coquetéis e celebrações intimistas. Converse com a equipe sobre seu evento.',[63],['Falar com a central',msg('Olá! Gostaria de informações sobre celebrações e eventos no Arrey Boutique.')]]
+ ['Piscina','Entre um mergulho e outro, descanse nas espreguiçadeiras e aproveite o dia sem pressa.',['al2','al1','81','101','100','82','83','102','75','103','77'],null,true],
+ ['Sala fitness','Para quem gosta de manter os treinos também durante a viagem.',['ft2','ft1','ft3','72'],null,true],
+ ['Celebrações','Um espaço para coquetéis e celebrações intimistas. Converse com a equipe sobre seu evento.',['ev1','ev2','63'],['Falar com a central',msg('Olá! Gostaria de informações sobre celebrações e eventos no Arrey Boutique.')]]
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;

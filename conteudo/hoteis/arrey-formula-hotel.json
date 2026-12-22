@@ -8,18 +8,18 @@
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg"
   ],
   "fotos_carrossel": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin2.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg"
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-2.jpg"
   ],
   "sobre_titulo": "Conforto para *trabalho ou lazer*",
   "sobre_texto": "São 117 apartamentos no bairro Ilhotas, em Teresina, com piscina ao ar livre e café da manhã incluído na diária.",
@@ -28,11 +28,11 @@
     {
       "nome": "Superior Single Queen",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen3.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen4.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen5.png"
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-4.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-5.jpg"
       ],
       "hospedes": 1,
       "area": 37,
@@ -41,9 +41,10 @@
     {
       "nome": "Double Twin",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin3.png"
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-4.jpg"
       ],
       "hospedes": 2,
       "area": 37,
@@ -52,11 +53,10 @@
     {
       "nome": "Triple Queen + Twin",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin3.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin4.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin5.png"
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-4.jpg"
       ],
       "hospedes": 3,
       "area": 37,
@@ -65,10 +65,11 @@
     {
       "nome": "Triple Twin",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin2.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin3.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin34png.png"
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-4.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-5.jpg"
       ],
       "hospedes": 3,
       "area": 37,
@@ -81,7 +82,10 @@
       "nome": "Piscina",
       "texto": "Área de lazer ao ar livre, com piscina e espaço para relaxar.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-4.jpg"
       ],
       "link_salas": ""
     },
@@ -89,9 +93,24 @@
       "nome": "Café da manhã",
       "texto": "Variado e incluído na diária.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-4.jpg"
+      ],
+      "link_salas": ""
+    },
+    {
+      "nome": "Recepção e convivência",
+      "texto": "Recepção acolhedora e espaços para relaxar.",
+      "fotos": [
+        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-1.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/recepcao-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/restaurante-3.jpg"
       ],
       "link_salas": ""
     },
@@ -99,22 +118,24 @@
       "nome": "Auditório",
       "texto": "Até 50 pessoas, para reuniões, treinamentos e aulas de pós-graduação.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-evento.jpg"
+        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-3.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-2.jpg",
+        "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-1.jpg"
       ],
       "link_salas": "../../eventos/index.html"
     }
   ],
   "galeria": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-lazer.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-double-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-queen-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-boutique-hotel-detalhe1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-triple-twin1.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-hotel-evento.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-formula-hotel-superiorSGL-queen2.png"
+    "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-queen-twin-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/sala-de-eventos-3.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-triple-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-1.jpg",
+    "assets/fotos/hoteis/arrey-formula-hotel/ap-double-twin-2.jpg"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-formula-hotel-teresina.png",
   "tour_360": "",

@@ -52,10 +52,10 @@ function viewer(list,i,label){
 }
 document.addEventListener('keydown',e=>{if($('.viewer')&&['ArrowLeft','ArrowRight'].includes(e.key))all('.viewer button')[+(e.key==='ArrowRight')].click()});
 // Nome, fotos, hóspedes, texto
-const rooms=H.quartos;$('#rooms').className=rooms.length===3?'tres':rooms.length%2===0&&rooms.length<5?'pares':'';
+const rooms=H.quartos;$('#rooms').className=rooms.length%3===0?'tres':rooms.length%2===0&&rooms.length<5?'pares':'';
 rooms.forEach(([title,pics,cabe,desc,area])=>{
  const el=document.createElement('article');el.className='room';
- el.innerHTML='<button class="frame"><img loading="lazy" src="'+media(pics[0])+'" alt="'+title+'"><span>Ver '+pics.length+(pics.length>1?' fotos':' foto')+' ＋</span></button><small>'+area+' m² &nbsp; · &nbsp; '+(cabe>1?'até '+cabe+' hóspedes':'1 hóspede')+'</small><h3>'+title+'</h3><p>'+desc+'</p><button class="link">Consultar disponibilidade ↗︎</button>';
+ el.innerHTML='<button class="frame"><img loading="lazy" src="'+media(pics[0])+'" alt="'+title+'"><span>Ver '+pics.length+(pics.length>1?' fotos':' foto')+' ＋</span></button><small>'+(area?area+' m² &nbsp; · &nbsp; ':'')+(cabe>1?'até '+cabe+' hóspedes':'1 hóspede')+'</small><h3>'+title+'</h3><p>'+desc+'</p><button class="link">Consultar disponibilidade ↗︎</button>';
  el.firstChild.onclick=()=>viewer(pics,0,title);el.lastChild.onclick=()=>book(title,cabe);$('#rooms').append(el)
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.

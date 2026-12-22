@@ -8,18 +8,16 @@
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg"
   ],
   "fotos_carrossel": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico4.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-2.jpg"
   ],
   "sobre_titulo": "Um hotel novo *em Picos*",
   "sobre_texto": "Estrutura moderna, para quem chega a Picos a trabalho ou a lazer.",
@@ -28,9 +26,9 @@
     {
       "nome": "Clássico",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico4.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-3.jpg"
       ],
       "hospedes": 2,
       "area": 19,
@@ -39,10 +37,9 @@
     {
       "nome": "Twin",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin4.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-3.jpg"
       ],
       "hospedes": 2,
       "area": 19,
@@ -51,10 +48,9 @@
     {
       "nome": "Triplo",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo1.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo4.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-3.jpg"
       ],
       "hospedes": 3,
       "area": 19,
@@ -63,11 +59,9 @@
     {
       "nome": "Triplo Casal",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal2.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal3.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal4.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal5.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-3.jpg"
       ],
       "hospedes": 3,
       "area": 25,
@@ -80,7 +74,11 @@
       "nome": "Café da manhã",
       "texto": "Variado, todos os dias, das 6h às 10h.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3.jpg"
       ],
       "link_salas": ""
     },
@@ -88,23 +86,25 @@
       "nome": "Área de convivência",
       "texto": "Um espaço para a família, os amigos ou uma conversa de negócios.",
       "fotos": [
-        "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
-        "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-2.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-3.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-1.jpg"
       ],
       "link_salas": ""
     }
   ],
   "galeria": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-triplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico2.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-classico4.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-picos-twin2.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-2.jpg"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
   "tour_360": "",
