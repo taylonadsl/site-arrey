@@ -16,8 +16,24 @@
    ${(o.condicoes||[]).length?`<ul class="pk-cond">${o.condicoes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
    <a class="pk-bt" href="https://wa.me/5586999961090?text=${msg}" target="_blank" rel="noopener">Reservar pelo WhatsApp</a></div></article>`};
   const s=document.createElement('section');s.id='pacotes';s.className='wrap pacotes';s.style.setProperty('--pk',COR);
-  s.innerHTML=`<small>Pacotes</small><h2>Pacotes <i>especiais</i></h2>${meu.map(art).join('')}`;
+  s.innerHTML=`<small class="pk-k">Pacotes</small><h2 class="pk-h"><span>Pacotes</span> <i>especiais</i></h2>${meu.map(art).join('')}`;
   const antes=document.querySelector(me.dataset.antes||'#local');antes?antes.before(s):document.querySelector('footer')?.before(s);
-  vai()}).catch(()=>{});
+  anima(s);vai()}).catch(()=>{});
+
+ // Movimento: revela ao rolar, foto com parallax, lista em cascata, valor contando
+ const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function anima(s){
+  s.querySelectorAll('.pk').forEach((a,k)=>{a.classList.toggle('inv',k%2===1);a.querySelectorAll('.pk-txt>*').forEach((el,i)=>el.style.setProperty('--i',i));a.querySelectorAll('.pk-inc li').forEach((el,i)=>el.style.setProperty('--j',i))});
+  if(calmo||!('IntersectionObserver' in window)){s.classList.add('pk-on');s.querySelectorAll('.pk').forEach(a=>a.classList.add('vis'));return}
+  const conta=el=>{const t=el.textContent,m=t.match(/([\d.]+),(\d{2})/);if(!m)return;const fim=+m[1].replace(/\./g,''),t0=performance.now(),D=1100;
+   const f=n=>n.toLocaleString('pt-BR');const passo=now=>{const p=Math.min(1,(now-t0)/D),e=1-Math.pow(1-p,3);el.textContent=t.replace(m[0],f(Math.round(fim*e))+','+(p<1?'00':m[2]));if(p<1)requestAnimationFrame(passo)};requestAnimationFrame(passo)};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
+   if(el===s){s.classList.add('pk-on');return}el.classList.add('vis');setTimeout(()=>el.querySelectorAll('.pk-precos b').forEach((b,i)=>setTimeout(()=>conta(b),i*140)),450)}),{threshold:.18,rootMargin:'0px 0px -8% 0px'});
+  io.observe(s);s.querySelectorAll('.pk').forEach(a=>io.observe(a));
+  // parallax leve na foto
+  const fotos=[...s.querySelectorAll('.pk-foto img')];let pend=false;
+  const mexe=()=>{pend=false;const h=innerHeight;fotos.forEach(img=>{const r=img.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;const p=(r.top+r.height/2-h/2)/h;img.style.setProperty('--py',(p*-38).toFixed(1)+'px')})};
+  addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(mexe)}},{passive:true});mexe();
+ }
  addEventListener('hashchange',vai);
 })();
