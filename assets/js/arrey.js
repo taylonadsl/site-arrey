@@ -75,7 +75,11 @@ all('form.ficha').forEach(f=>f.onsubmit=async e=>{e.preventDefault();const c={};
  try{const r=await window.arreyEnvia(f.dataset.titulo,c);av.textContent=r==='whatsapp'?'Sua mensagem está pronta no WhatsApp. É só enviar.':'Recebemos seu contato.';if(r!=='whatsapp')f.reset()}catch{av.textContent='Não foi enviado. Tente de novo ou chame no WhatsApp.'}});
 
 // Busca de salas
-const br=$('#pessoas');if(br){const fm=$('#formato'),out=$('.busca output'),cnt=$('#achou');const ve=()=>{const p=+br.value;out.textContent=p+(p===1?' pessoa':' pessoas');let n=0;all('.sal li').forEach(l=>{const q=+(JSON.parse(l.dataset.cap)[fm.value]||0),ok=q>=p;l.classList.toggle('nao',!ok);$('.cap',l).textContent=q?'Até '+q+' pessoas':'Não atende neste formato';n+=ok});cnt.textContent=n?n+(n===1?' sala do Gran Hotel atende':' salas do Gran Hotel atendem')+' este evento.':'Fale com a equipe: o centro de eventos recebe até 1.500 pessoas.'};br.oninput=fm.onchange=ve;ve()}
+const br=$('#pessoas');if(br){const fm=$('#formato'),out=$('.busca output'),cnt=$('#achou'),ul=$('.sal'),its=all('.sal li');const ve=()=>{const p=+br.value,f=fm.value;out.textContent=p+(p===1?' pessoa':' pessoas');const cap=l=>+(JSON.parse(l.dataset.cap)[f]||0);
+ // Só as salas que comportam o grupo, da menor para a maior, e no máximo as 3 de tamanho mais próximo
+ const boas=its.filter(l=>cap(l)>=p).sort((x,y)=>cap(x)-cap(y)).slice(0,3);
+ its.forEach(l=>{l.hidden=!boas.includes(l);l.classList.remove('nao');$('.cap',l).textContent='Até '+cap(l)+' pessoas'});boas.forEach(l=>ul.append(l));
+ cnt.textContent=boas.length?(boas.length===1?'A sala ideal no Gran Hotel para este evento:':'As salas ideais no Gran Hotel para este evento, da menor para a maior:'):'Fale com a equipe: o centro de eventos recebe até 1.500 pessoas.'};br.oninput=fm.onchange=ve;ve()}
 
 // Topo: some ao descer e volta ao subir (celular)
 {let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-y0)<8)return;topo.classList.toggle('sobe',innerWidth<=780&&y>y0&&y>500);y0=y},{passive:true})}
