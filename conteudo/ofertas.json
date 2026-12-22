@@ -3,66 +3,133 @@
     "titulo": "Pacote Noivas",
     "hotel": "arrey-beach-hotel",
     "foto": "assets/fotos/pacotes/pacote-noivas.jpg",
-    "link": "oferta/pacote-noivas/index.html",
+    "link": "",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
     "foto_base": "assets/fotos/pacotes/pacote-noivas.jpg",
-    "hoteis": [
-      "arrey-boutique-hotel",
-      "arrey-beach-hotel",
-      "arrey-rio-poty-hotel",
-      "arrey-gran-hotel",
-      "arrey-executive-hotel"
-    ]
+    "slug": "noivas",
+    "subtitulo": "O começo perfeito para um dia inesquecível",
+    "foto_pacote": "assets/fotos/pacotes/noivas-topo.jpg",
+    "texto": "Pensado com todo cuidado e delicadeza, o Pacote para Noivas oferece um ambiente acolhedor e sofisticado para que seu grande dia comece do jeito que merece: leve, especial e cheio de emoção. Aqui, cada detalhe é preparado para proporcionar conforto, tranquilidade e uma experiência encantadora antes da cerimônia.\nSeja para os momentos de beleza, para as fotos oficiais ou simplesmente para viver esse dia com mais calma e significado, nosso pacote foi criado para transformar a preparação em uma memória tão marcante quanto o “sim”.",
+    "inclui": [
+      "Hospedagem das 10h às 18h do dia seguinte",
+      "Robe para a noiva",
+      "Diária com early check-in e late check-out",
+      "Espumante",
+      "Estacionamento"
+    ],
+    "precos": [
+      {
+        "nome": "Suíte",
+        "valor": "R$ 700,00"
+      },
+      {
+        "nome": "Luxo Casal",
+        "valor": "R$ 500,00"
+      }
+    ],
+    "condicoes": []
   },
   {
     "titulo": "Pacote Romântico",
     "hotel": "arrey-boutique-hotel",
     "foto": "assets/fotos/pacotes/romantico-cartao.jpg",
-    "link": "oferta/pacote-romantico-2/index.html",
+    "link": "",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
     "foto_base": "assets/fotos/pacotes/romantico-cartao.jpg",
-    "hoteis": [
-      "arrey-boutique-hotel",
-      "arrey-beach-hotel",
-      "arrey-rio-poty-hotel",
-      "arrey-gran-hotel",
-      "arrey-executive-hotel"
+    "slug": "romantico",
+    "subtitulo": "Para transformar a hospedagem em um momento inesquecível a dois",
+    "foto_pacote": "assets/fotos/pacotes/romantico-topo.jpg",
+    "texto": "Para comemorar um aniversário de namoro ou de casamento, fazer um pedido especial ou simplesmente dizer “eu te amo”. O quarto é preparado com antecedência para receber o casal num clima aconchegante.",
+    "inclui": [
+      "Espumante gelado",
+      "Tábua de frios para dois",
+      "Luzes decorativas e velas artificiais",
+      "4 fotos estilo polaroid e 2 fotos 10×15 cm"
+    ],
+    "precos": [
+      {
+        "nome": "Valor do pacote",
+        "valor": "R$ 280,00"
+      }
+    ],
+    "condicoes": [
+      "Pagamento integral antecipado para confirmar a reserva.",
+      "Disponível somente com reserva antecipada e sujeito à disponibilidade."
     ]
   },
   {
     "titulo": "Pacote de aniversário",
     "hotel": "arrey-boutique-hotel",
     "foto": "assets/fotos/pacotes/pacote-aniversario.jpg",
-    "link": "oferta/pacote-de-aniversario/index.html",
+    "link": "",
     "categoria": "Celebração",
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
     "foto_base": "assets/fotos/pacotes/pacote-aniversario.jpg",
-    "hoteis": [
-      "arrey-boutique-hotel",
-      "arrey-beach-hotel",
-      "arrey-rio-poty-hotel",
-      "arrey-gran-hotel",
-      "arrey-executive-hotel"
+    "slug": "aniversario",
+    "subtitulo": "Celebre com charme no Arrey Boutique Hotel",
+    "foto_pacote": "assets/fotos/pacotes/aniversario-topo.jpg",
+    "texto": "Um aniversário para lembrar, com quem você ama, em Barra Grande. O quarto é decorado para a comemoração.",
+    "inclui": [
+      "Mini bolo para marcar a data",
+      "4 fotos estilo polaroid e 2 fotos 10×15 cm",
+      "Luzes eletrônicas piscantes, para o clima de festa",
+      "Pétalas sintéticas para decorar o quarto",
+      "Velas eletrônicas"
+    ],
+    "precos": [
+      {
+        "nome": "Valor do pacote",
+        "valor": "R$ 280,00"
+      }
+    ],
+    "condicoes": [
+      "Pagamento integral antecipado para confirmar a reserva.",
+      "Disponível somente com reserva antecipada e sujeito à disponibilidade."
     ]
   },
   {
     "titulo": "Pacote Romântico",
     "hotel": "arrey-gran-hotel",
     "foto": "assets/fotos/gran-quarto.jpg",
-    "link": "oferta/pacote-romantico-arrey-gran-hotel/index.html",
+    "link": "",
     "categoria": "Celebração",
     "descricao": "A oferta do Arrey Gran Hotel para casais.",
     "inicial": false,
     "ativa": true,
     "foto_base": "assets/fotos/gran-quarto.jpg",
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg"
+    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-gran-hotel-acomodacao.jpg",
+    "slug": "romantico",
+    "subtitulo": "Perfeito para viver o romance sem pressa!",
+    "foto_pacote": "assets/fotos/hoteis/arrey-gran-hotel/suite-sense-confort-1.jpg",
+    "texto": "Celebre momentos especiais com uma hospedagem na Suíte Senses Confort. São três pacotes, do mais simples ao mais completo.",
+    "inclui": [],
+    "precos": [
+      {
+        "nome": "Pacote Roma",
+        "valor": "R$ 1.160,00",
+        "detalhe": "Suíte, decoração temática, morangos com chocolate, espumante ou bebida sem álcool, café da manhã no quarto, estacionamento e late check-out até 16h."
+      },
+      {
+        "nome": "Pacote Viena",
+        "valor": "R$ 1.460,00",
+        "detalhe": "Tudo do Pacote Roma, mais chocolates finos, espumante, vinho ou drink à escolha e almoço ou jantar no quarto."
+      },
+      {
+        "nome": "Pacote Paris",
+        "valor": "R$ 1.760,00",
+        "detalhe": "Tudo do Pacote Viena, mais recepção especial, um mimo, buquê de flores, tábua de frios e estacionamento gratuito."
+      }
+    ],
+    "condicoes": [
+      "Pagamento à vista, no Pix ou no cartão em até 3x sem juros."
+    ]
   }
 ]

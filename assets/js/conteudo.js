@@ -14,14 +14,21 @@ const hd=o=>o.hd&&o.foto===o.foto_base?o.hd:'';
 function ofertas(rede,of){
  const H=Object.fromEntries(rede.map(h=>[h.id,h]));
  const ativas=of.filter(o=>o.ativa!==false&&o.titulo&&H[o.hotel]);
- const cartao=(o,i)=>{const h=H[o.hotel],l=url(o.link)||url(h.link),fora=/^https?:/.test(l),d=hd(o);
-  return `<a class="oferta" data-d="${i*90}" style="--h:${esc(h.cor)}" href="${esc(l)}"${fora?' target="_blank" rel="noopener"':''}><div><img loading="lazy" src="${esc(url(o.foto||h.mini))}"${d?` data-hd="${esc(d)}"`:''} alt=""></div><h3>${esc(o.titulo)}</h3><p>${(o.hoteis||[]).length>1?'Em '+o.hoteis.length+' hotéis Arrey, você escolhe':esc(h.nome)+', '+esc(h.cidade)}</p></a>`};
+ // Um pacote pode estar em mais de um hotel: o cartão é um só e a pessoa escolhe o hotel
+ const chave=o=>o.slug||o.titulo,pag=o=>R+'hotel/'+o.hotel+'/index.html'+(o.slug?'#pacote-'+o.slug:''),grupo=o=>ativas.filter(x=>chave(x)===chave(o));
+ const cartao=(o,i)=>{const h=H[o.hotel],g=grupo(o),d=hd(o),l=o.slug?pag(o):(url(o.link)||url(h.link)),fora=/^https?:/.test(l);
+  return `<a class="oferta" data-d="${i*90}" style="--h:${esc(h.cor)}" href="${esc(l)}"${g.length>1?` data-escolha="${esc(chave(o))}"`:''}${fora?' target="_blank" rel="noopener"':''}><div><img loading="lazy" src="${esc(url(o.foto||h.mini))}"${d?` data-hd="${esc(d)}"`:''} alt=""></div><h3>${esc(o.titulo)}</h3><p>${g.length>1?g.map(x=>esc(H[x.hotel].nome.replace('Arrey ',''))).join(' ou '):esc(h.nome)+', '+esc(h.cidade)}</p></a>`};
  document.querySelectorAll('[data-ofertas]').forEach(c=>{
-  const l=c.dataset.ofertas==='inicial'?ativas.filter(o=>o.inicial):ativas;
-  c.querySelectorAll('.oferta').forEach(a=>a.remove());c.insertAdjacentHTML('beforeend',l.map(cartao).join(''))});
+  const l=c.dataset.ofertas==='inicial'?ativas.filter(o=>o.inicial):ativas,vis=new Set(),u=l.filter(o=>!vis.has(chave(o))&&vis.add(chave(o)));
+  c.querySelectorAll('.oferta').forEach(a=>a.remove());c.insertAdjacentHTML('beforeend',u.map(cartao).join(''))});
+ // Janela de escolha do hotel
+ document.addEventListener('click',e=>{const a=e.target.closest('[data-escolha]');if(!a)return;e.preventDefault();
+  const g=ativas.filter(x=>chave(x)===a.dataset.escolha);let dl=document.querySelector('dialog.escolha');if(!dl){dl=document.createElement('dialog');dl.className='escolha';document.body.append(dl);dl.onclick=ev=>{if(ev.target===dl)dl.close()}}
+  dl.innerHTML=`<button class="x" aria-label="Fechar">×</button><small>${esc(g[0].titulo)}</small><h2>Em qual hotel?</h2><p>Escolha o hotel para ver o pacote.</p><div class="ops">${g.map(x=>`<a href="${esc(pag(x))}" style="--h:${esc(H[x.hotel].cor)}"><img src="${esc(url(x.foto_pacote||x.foto))}" alt=""><span><b>${esc(H[x.hotel].nome)}</b>${esc(H[x.hotel].cidade)}${x.precos&&x.precos[0]?' · a partir de '+esc(x.precos[0].valor):''}</span></a>`).join('')}</div>`;
+  dl.querySelector('.x').onclick=()=>dl.close();dl.showModal()});
  const cx=document.querySelector('#ofertas .cartoes');
- if(cx&&ID){const meu=ativas.filter(o=>o.hotel===ID||(o.hoteis||[]).includes(ID)),cent=cx.querySelector('.ask');
-  if(meu.length){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n'+meu.map(o=>`<a class="place" ${/^https?:/.test(o.link)?'target="_blank" rel="noopener" ':''}href="${esc(url(o.link)||'#desconto')}"><small>${esc(o.categoria||'Oferta')}</small><h3>${esc(o.titulo)}</h3><p>${esc(o.descricao||'')}</p><span class="link">Ver o pacote ↗︎</span></a>`).join('\n'))}
+ if(cx&&ID){const meu=ativas.filter(o=>o.hotel===ID),cent=cx.querySelector('.ask');
+  if(meu.length){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n'+meu.map(o=>`<a class="place" href="${o.slug?'#pacote-'+esc(o.slug):esc(url(o.link)||'#desconto')}"><small>${esc(o.categoria||'Oferta')}</small><h3>${esc(o.titulo)}</h3><p>${esc(o.subtitulo||o.descricao||'')}</p><span class="link">Ver o pacote ↓</span></a>`).join('\n'))}
   else if(!cent){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n<a class="place ask" target="_blank" rel="noopener" href="#"><small>Atendimento</small><h3>Fale com a central</h3><p>Tire dúvidas e peça sua reserva pelo WhatsApp.</p><span class="link">Chamar no WhatsApp ↗︎</span></a>')}}
 }
 

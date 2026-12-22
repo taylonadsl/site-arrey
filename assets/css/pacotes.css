@@ -1,0 +1,35 @@
+/* Pacotes dentro da página do hotel (assets/js/pacotes.js) */
+.pacotes{padding-top:90px;padding-bottom:90px;scroll-margin-top:80px}
+.pacotes>h2{margin-bottom:40px}
+.pk{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start;padding:40px 0;border-top:1px solid #0000001a;scroll-margin-top:90px}
+.pk-foto{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#0001}
+.pk-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.pk h3{font-size:clamp(28px,3vw,40px);line-height:1.1;margin:0 0 8px}
+.pk-sub{font-size:19px;opacity:.75;margin:0 0 20px}
+.pk-txt>p{line-height:1.65;margin:0 0 14px;max-width:62ch}
+.pk h4{font-size:18px;margin:26px 0 12px}
+.pk-inc{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pk-inc li{position:relative;padding-left:30px;line-height:1.45}
+.pk-inc li:before{content:'';position:absolute;left:2px;top:.3em;width:15px;height:8px;border:solid var(--pk);border-width:0 0 2.5px 2.5px;rotate:-45deg}
+.pk-precos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:26px}
+.pk-precos>div{border-radius:16px;padding:16px 18px;background:color-mix(in srgb,var(--pk) 9%,#fff);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--pk) 25%,transparent)}
+.pk-precos span{display:block;font-size:14px;opacity:.75}
+.pk-precos b{display:block;font-size:26px;color:color-mix(in srgb,var(--pk) 80%,#000);margin-top:2px}
+.pk-precos p{font-size:14px;line-height:1.5;margin:8px 0 0;opacity:.85}
+.pk-cond{list-style:none;padding:0;margin:16px 0 0;font-size:14px;line-height:1.5;opacity:.75;display:grid;gap:4px}
+.pk-bt{display:inline-flex;align-items:center;justify-content:center;margin-top:24px;min-height:52px;padding:0 28px;border-radius:999px;background:color-mix(in srgb,var(--pk) 82%,#000);color:#fff!important;font-weight:600;text-decoration:none;transition:translate .25s,background .25s}
+.pk-bt:hover{translate:0 -2px;background:color-mix(in srgb,var(--pk) 65%,#000)}
+@media(max-width:780px){.pacotes{padding-top:60px;padding-bottom:60px}.pk{grid-template-columns:1fr;gap:22px}.pk-foto{aspect-ratio:4/3}}
+/* Janela "Em qual hotel?" da página inicial */
+dialog.escolha{border:0;border-radius:24px;padding:30px;width:min(520px,92vw);color:#071f55;box-shadow:0 40px 90px -30px #000a}
+dialog.escolha::backdrop{background:#071f55a6;backdrop-filter:blur(3px)}
+dialog.escolha small{font-size:14px;opacity:.7}
+dialog.escolha h2{font-size:32px;line-height:1.1;margin:4px 0 6px}
+dialog.escolha>p{opacity:.75;margin:0 0 18px}
+dialog.escolha .x{position:absolute;top:14px;right:16px;width:38px;height:38px;border:0;border-radius:50%;background:#eef4ff;font-size:24px;line-height:1;color:#071f55;cursor:pointer}
+dialog.escolha .ops{display:grid;gap:12px}
+dialog.escolha .ops a{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center;padding:10px;border-radius:16px;background:#f3f7ff;color:#071f55;text-decoration:none;box-shadow:inset 4px 0 0 var(--h);transition:translate .2s,background .2s}
+dialog.escolha .ops a:hover{translate:0 -2px;background:#e6efff}
+dialog.escolha .ops img{width:86px;height:64px;object-fit:cover;border-radius:10px}
+dialog.escolha .ops b{display:block;font-size:18px}
+dialog.escolha .ops span{font-size:14px;line-height:1.4}
