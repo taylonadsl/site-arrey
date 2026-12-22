@@ -15,12 +15,12 @@ function ofertas(rede,of){
  const H=Object.fromEntries(rede.map(h=>[h.id,h]));
  const ativas=of.filter(o=>o.ativa!==false&&o.titulo&&H[o.hotel]);
  const cartao=(o,i)=>{const h=H[o.hotel],l=url(o.link)||url(h.link),fora=/^https?:/.test(l),d=hd(o);
-  return `<a class="oferta" data-d="${i*90}" style="--h:${esc(h.cor)}" href="${esc(l)}"${fora?' target="_blank" rel="noopener"':''}><div><img loading="lazy" src="${esc(url(o.foto||h.mini))}"${d?` data-hd="${esc(d)}"`:''} alt=""></div><h3>${esc(o.titulo)}</h3><p>${esc(h.nome)}, ${esc(h.cidade)}</p></a>`};
+  return `<a class="oferta" data-d="${i*90}" style="--h:${esc(h.cor)}" href="${esc(l)}"${fora?' target="_blank" rel="noopener"':''}><div><img loading="lazy" src="${esc(url(o.foto||h.mini))}"${d?` data-hd="${esc(d)}"`:''} alt=""></div><h3>${esc(o.titulo)}</h3><p>${(o.hoteis||[]).length>1?'Em '+o.hoteis.length+' hotéis Arrey, você escolhe':esc(h.nome)+', '+esc(h.cidade)}</p></a>`};
  document.querySelectorAll('[data-ofertas]').forEach(c=>{
   const l=c.dataset.ofertas==='inicial'?ativas.filter(o=>o.inicial):ativas;
   c.querySelectorAll('.oferta').forEach(a=>a.remove());c.insertAdjacentHTML('beforeend',l.map(cartao).join(''))});
  const cx=document.querySelector('#ofertas .cartoes');
- if(cx&&ID){const meu=ativas.filter(o=>o.hotel===ID),cent=cx.querySelector('.ask');
+ if(cx&&ID){const meu=ativas.filter(o=>o.hotel===ID||(o.hoteis||[]).includes(ID)),cent=cx.querySelector('.ask');
   if(meu.length){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n'+meu.map(o=>`<a class="place" ${/^https?:/.test(o.link)?'target="_blank" rel="noopener" ':''}href="${esc(url(o.link)||'#desconto')}"><small>${esc(o.categoria||'Oferta')}</small><h3>${esc(o.titulo)}</h3><p>${esc(o.descricao||'')}</p><span class="link">Ver o pacote ↗︎</span></a>`).join('\n'))}
   else if(!cent){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n<a class="place ask" target="_blank" rel="noopener" href="#"><small>Atendimento</small><h3>Fale com a central</h3><p>Tire dúvidas e peça sua reserva pelo WhatsApp.</p><span class="link">Chamar no WhatsApp ↗︎</span></a>')}}
 }

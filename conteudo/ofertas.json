@@ -8,7 +8,14 @@
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/fotos/pacotes/pacote-noivas.jpg"
+    "foto_base": "assets/fotos/pacotes/pacote-noivas.jpg",
+    "hoteis": [
+      "arrey-boutique-hotel",
+      "arrey-beach-hotel",
+      "arrey-rio-poty-hotel",
+      "arrey-gran-hotel",
+      "arrey-executive-hotel"
+    ]
   },
   {
     "titulo": "Pacote Romântico",
@@ -19,7 +26,14 @@
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/fotos/pacotes/romantico-cartao.jpg"
+    "foto_base": "assets/fotos/pacotes/romantico-cartao.jpg",
+    "hoteis": [
+      "arrey-boutique-hotel",
+      "arrey-beach-hotel",
+      "arrey-rio-poty-hotel",
+      "arrey-gran-hotel",
+      "arrey-executive-hotel"
+    ]
   },
   {
     "titulo": "Pacote de aniversário",
@@ -30,7 +44,14 @@
     "descricao": "Consulte as condições do pacote antes de reservar.",
     "inicial": true,
     "ativa": true,
-    "foto_base": "assets/fotos/pacotes/pacote-aniversario.jpg"
+    "foto_base": "assets/fotos/pacotes/pacote-aniversario.jpg",
+    "hoteis": [
+      "arrey-boutique-hotel",
+      "arrey-beach-hotel",
+      "arrey-rio-poty-hotel",
+      "arrey-gran-hotel",
+      "arrey-executive-hotel"
+    ]
   },
   {
     "titulo": "Pacote Romântico",
