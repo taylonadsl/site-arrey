@@ -1,14 +1,14 @@
 /* Pop-up "15% OFF na primeira reserva".
    Abre sozinho só na página inicial (body com data-popup) e em qualquer botão com data-desconto. */
 (()=>{
- const ENVIO='';               // endereço que recebe os cadastros (CRM, WordPress...). Vazio = envia pelo WhatsApp da central.
+ const ENVIO='/envio/';        // programa no servidor que manda o cadastro para marketing@arreyhotels.com.br. Vazio = envia pelo WhatsApp da central.
  const WHATS='5586999961090';
  const ESPERA=1200;            // milésimos de segundo até abrir na página inicial
  const INCLINA=9, DESLOCA=12;  // graus de inclinação e pixels que acompanha o mouse
 
  // Também usado pela newsletter e pelo formulário de contato.
  window.arreyEnvia=async(titulo,campos)=>{
-  if(ENVIO){const r=await fetch(ENVIO,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({assunto:titulo,...campos})});if(!r.ok)throw Error(r.status);return'enviado'}
+  if(ENVIO){const r=await fetch(ENVIO,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...campos,'Página':location.pathname,assunto:titulo})});if(!r.ok)throw Error(r.status);return'enviado'}
   open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(titulo+'\n'+Object.entries(campos).filter(c=>c[1]).map(([k,v])=>k+': '+v).join('\n')),'_blank','noopener');return'whatsapp'};
 
  const d=document.createElement('dialog');d.className='dsc';d.setAttribute('aria-labelledby','dsc-t');
