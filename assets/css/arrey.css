@@ -286,3 +286,7 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 @media (min-width:781px){.casa .fotos img.alta{object-position:50% 42%}}
 
 .indice button{white-space:nowrap;padding-right:22px}
+
+.leque .fita,.leque article:not(.on) .fita{font-size:17px}
+.leque .fita span{font-size:15px}
+@media(max-width:900px){.leque article .fita,.leque article:not(.on) .fita{flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;font-size:18px}.leque .fita span{font-size:14px}}
