@@ -31,7 +31,7 @@ function ofertas(rede,of){
  const cx=document.querySelector('#ofertas .cartoes');
  if(cx&&ID){const meu=ativas.filter(o=>o.hotel===ID),cent=cx.querySelector('.ask');
   if(meu.length){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n'+meu.map(o=>`<a class="place" href="${o.slug?'#pacote-'+esc(o.slug):esc(url(o.link)||'#desconto')}"><small>${esc(o.categoria||'Oferta')}</small><h3>${esc(o.titulo)}</h3><p>${esc(o.subtitulo||o.descricao||'')}</p><span class="link">Ver o pacote ↓</span></a>`).join('\n'))}
-  else if(!cent){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n<a class="place ask" target="_blank" rel="noopener" href="#"><small>Atendimento</small><h3>Fale com a central</h3><p>Tire dúvidas e peça sua reserva pelo WhatsApp.</p><span class="link">Chamar no WhatsApp ↗︎</span></a>')}}
+  else if(!cent){[...cx.children].slice(1).forEach(a=>a.remove());cx.insertAdjacentHTML('beforeend','\n<a class="place ask" target="_blank" rel="noopener" href="#"><small>Atendimento</small><h3>Fale com a central</h3><p>Tire suas dúvidas e faça sua reserva pelo WhatsApp.</p><span class="link">Faça sua reserva ↗︎</span></a>')}}
 }
 
 function hotel(h,rede){
