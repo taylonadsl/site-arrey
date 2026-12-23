@@ -16,7 +16,7 @@ window.HOTEIS=[
    -2.9108322,
    -41.4124939
   ],
-  "end": "Rua Francisco Paulino da Silva, 439, Cajueiro da Praia – PI, 64222-000"
+  "end": "Rua Francisco Paulino da Silva, 439, Cajueiro da Praia, Piauí, Brasil, 64222-000"
  },
  {
   "id": "arrey-beach-hotel",
@@ -35,7 +35,7 @@ window.HOTEIS=[
    -2.899892,
    -41.690707
   ],
-  "end": "BR 343, s/n, Reis Veloso, Parnaíba – PI, 64204-260"
+  "end": "BR 343, s/n, Reis Veloso, Parnaíba, Piauí, Brasil, 64204-260"
  },
  {
   "id": "arrey-rio-poty-hotel",
@@ -54,7 +54,7 @@ window.HOTEIS=[
    -2.886505,
    -41.64036
   ],
-  "end": "R. dos Magistrados, 2350, Atalaia, Luís Correia – PI, 64220-000"
+  "end": "R. dos Magistrados, 2350, Atalaia, Luís Correia, Piauí, Brasil, 64220-000"
  },
  {
   "id": "arrey-gran-hotel",
@@ -73,7 +73,7 @@ window.HOTEIS=[
    -5.0786838,
    -42.7720425
   ],
-  "end": "R. Jaime da Silveira, 433, São Cristóvão, Teresina – PI, 64056-030"
+  "end": "R. Jaime da Silveira, 433, São Cristóvão, Teresina, Piauí, Brasil, 64056-030"
  },
  {
   "id": "arrey-executive-hotel",
@@ -92,7 +92,7 @@ window.HOTEIS=[
    -5.086904,
    -42.794565
   ],
-  "end": "R. Regeneração, 469, Ilhotas, Teresina – PI, 64001-690"
+  "end": "R. Regeneração, 469, Ilhotas, Teresina, Piauí, Brasil, 64001-690"
  },
  {
   "id": "arrey-formula-hotel",
@@ -111,7 +111,7 @@ window.HOTEIS=[
    -5.088304,
    -42.794564
   ],
-  "end": "R. José Olímpio de Melo, 3330, Ilhotas, Teresina – PI, 64014-063"
+  "end": "R. José Olímpio de Melo, 3330, Ilhotas, Teresina, Piauí, Brasil, 64014-063"
  },
  {
   "id": "arrey-express-hotel",
@@ -130,7 +130,7 @@ window.HOTEIS=[
    -5.0814844,
    -42.7638847
   ],
-  "end": "Av. João XXIII, 3800, Jóquei, Teresina – PI, 64049-010"
+  "end": "Av. João XXIII, 3800, Jóquei, Teresina, Piauí, Brasil, 64049-010"
  },
  {
   "id": "arrey-express-hotel-piracuruca",
@@ -148,7 +148,7 @@ window.HOTEIS=[
    -3.945014,
    -41.723206
   ],
-  "end": "Rodovia BR-343, s/n, Piracuruca – PI, 64240-000"
+  "end": "Rodovia BR-343, s/n, Piracuruca, Piauí, Brasil, 64240-000"
  },
  {
   "id": "arrey-express-hotel-picos",
@@ -167,7 +167,7 @@ window.HOTEIS=[
    -7.0803073,
    -41.4884678
   ],
-  "end": "Av. Severo Eulálio, 259-305, Canto da Várzea, Picos – PI, 64600-000"
+  "end": "Av. Severo Eulálio, 259-305, Canto da Várzea, Picos, Piauí, Brasil, 64600-000"
  },
  {
   "id": "arrey-formula-hotel-itaueira",
@@ -186,7 +186,7 @@ window.HOTEIS=[
    -7.59727,
    -43.032237
   ],
-  "end": "Rodovia PI-140, Km 100, 1152, Alto Sereno, Itaueira – PI, 64820-000"
+  "end": "Rodovia PI-140, Km 100, 1152, Alto Sereno, Itaueira, Piauí, Brasil, 64820-000"
  },
  {
   "id": "arrey-formula-hotel-urucui",
@@ -205,6 +205,6 @@ window.HOTEIS=[
    -7.287791,
    -44.504473
   ],
-  "end": "Av. Boa Safra, s/n, Quadra L, Lote 01, Uruçuí – PI, 64860-000"
+  "end": "Av. Boa Safra, s/n, Quadra L, Lote 01, Uruçuí, Piauí, Brasil, 64860-000"
  }
 ];
