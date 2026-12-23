@@ -19,7 +19,8 @@ const abertura=H.hero,TROCA=6500;
 (()=>{
  const caixa=$('#slides'),prontas=[];let atual=-1;
  const mostra=k=>{prontas.forEach((im,j)=>{im.classList.toggle('sai',j===atual&&j!==k);im.classList.toggle('on',j===k)});atual=k};
- abertura.forEach(n=>{const im=new Image();im.alt='';im.onload=()=>{if(im.naturalHeight>im.naturalWidth*1.05)im.classList.add('alta');prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0))};im.src=media(n);caixa.append(im)});
+ // Uma por vez: a primeira aparece logo e as outras vêm em seguida.
+ const carrega=k=>{const n=abertura[k];if(!n)return;const im=new Image();let foi;const segue=()=>{if(!foi){foi=1;carrega(k+1)}};im.onerror=segue;im.alt='';im.onload=()=>{if(im.naturalHeight>im.naturalWidth*1.05)im.classList.add('alta');prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0));segue()};im.src=media(n);caixa.append(im)};carrega(0);
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(prontas.length>1&&!document.hidden&&scrollY<innerHeight)mostra((atual+1)%prontas.length)},TROCA);
 })();
 const tour=H.tour;
@@ -63,7 +64,7 @@ if(!H.experiencias.length){document.getElementById('experiencias')?.remove();doc
 const experiences=H.experiencias.map(e=>[e[0],e[1],e[2],e[3]&&[/wa\.me/.test(e[3])?'Reservas pelo WhatsApp':'Conhecer as salas',e[3]],e[2].length>1]);
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;
- el.innerHTML='<summary>'+name+'</summary>'+(desc?'<p>'+desc+'</p>':'')+(mostra?'<div class="minis'+(pics.length>7?' muitas':'')+'">'+pics.map((n,k)=>'<button aria-label="Ver foto '+(k+1)+' de '+name+'"><img src="'+media(n)+'" alt=""></button>').join('')+'</div>':'')+(cta?'<a class="link" href="'+cta[1]+'"'+(/^https?:/.test(cta[1])?' target="_blank" rel="noopener"':'')+'>'+cta[0]+' ↗︎</a>':'');
+ el.innerHTML='<summary>'+name+'</summary>'+(desc?'<p>'+desc+'</p>':'')+(mostra?'<div class="minis'+(pics.length>7?' muitas':'')+'">'+pics.map((n,k)=>'<button aria-label="Ver foto '+(k+1)+' de '+name+'"><img loading="lazy" src="'+media(n)+'" alt=""></button>').join('')+'</div>':'')+(cta?'<a class="link" href="'+cta[1]+'"'+(/^https?:/.test(cta[1])?' target="_blank" rel="noopener"':'')+'>'+cta[0]+' ↗︎</a>':'');
  const minis=[...el.querySelectorAll('.minis button')];
  function select(k=0){ $('#expImage').src=media(pics[k]);$('#expImage').alt=name;$('#expPhoto').onclick=()=>viewer(pics,k,name);minis.forEach((b,n)=>b.setAttribute('aria-pressed',n===k)) }
  minis.forEach((b,k)=>b.onclick=()=>{select(k);if(innerWidth<=780)viewer(pics,k,name)});

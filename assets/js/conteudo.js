@@ -39,7 +39,7 @@ function hotel(h,rede){
  document.querySelectorAll('[data-f]').forEach(e=>{const v=h[e.dataset.f];if(v)e.src=url(v)});
  document.querySelectorAll('[data-tel]').forEach(a=>{const v=(h.telefone||'').trim();a.style.display=v?'':'none';a.textContent='Hotel '+v;a.href='tel:+55'+v.replace(/\D/g,'')});
  const tr=document.querySelector('#carrossel .trilho'),fc=lista(h.fotos_carrossel);
- if(tr&&fc.length)tr.innerHTML=fc.map((f,i)=>`<figure><img draggable="false" src="${esc(url(f))}" alt="${esc(h.nome)}, foto ${i+1}"></figure>`).join('');
+ if(tr&&fc.length)tr.innerHTML=fc.map((f,i)=>`<figure><img loading="lazy" draggable="false" src="${esc(url(f))}" alt="${esc(h.nome)}, foto ${i+1}"></figure>`).join('');
  window.HOTEL={nome:h.nome,cidade:h.cidade,geo:h.geo,tour:h.tour_360||null,desbravador:!!h.desbravador,
   hero:lista(h.fotos_abertura).map(url),galeria:lista(h.galeria).map(url),
   rede:rede.filter(r=>r.id!==ID).map(r=>[r.nome,r.cidade,'../'+r.id+'/index.html']),

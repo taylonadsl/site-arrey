@@ -70,7 +70,8 @@ const abertura=['lazer2','lz2','lz3','drink'],TROCA=6500;
 (()=>{
  const caixa=$('#slides'),prontas=[];let atual=-1;
  const mostra=k=>{prontas.forEach((im,j)=>{im.classList.toggle('sai',j===atual&&j!==k);im.classList.toggle('on',j===k)});atual=k};
- abertura.forEach(n=>{const im=new Image();im.alt='';im.onload=()=>{prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0))};im.src=media(n);caixa.append(im)});
+ // Uma por vez: a primeira aparece logo e as outras vêm em seguida.
+ const carrega=k=>{const n=abertura[k];if(!n)return;const im=new Image();let foi;const segue=()=>{if(!foi){foi=1;carrega(k+1)}};im.onerror=segue;im.alt='';im.onload=()=>{prontas.push(im);if(atual<0)requestAnimationFrame(()=>mostra(0));segue()};im.src=media(n);caixa.append(im)};carrega(0);
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(prontas.length>1&&!document.hidden&&scrollY<innerHeight)mostra((atual+1)%prontas.length)},TROCA);
 })();
 const tour='https://kuula.co/share/collection/7M1Jx?logo=1&info=0&logosize=130&fs=1&vr=1&zoom=1&initload=0&thumbs=1&inst=pt';
@@ -123,7 +124,7 @@ const experiences=[
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;
- el.innerHTML='<summary>'+name+'</summary>'+(desc?'<p>'+desc+'</p>':'')+(mostra?'<div class="minis'+(pics.length>7?' muitas':'')+'">'+pics.map((n,k)=>'<button aria-label="Ver foto '+(k+1)+' de '+name+'"><img src="'+media(n)+'" alt=""></button>').join('')+'</div>':'')+(cta?'<a class="link" target="_blank" rel="noopener" href="'+cta[1]+'">'+cta[0]+' ↗︎</a>':'');
+ el.innerHTML='<summary>'+name+'</summary>'+(desc?'<p>'+desc+'</p>':'')+(mostra?'<div class="minis'+(pics.length>7?' muitas':'')+'">'+pics.map((n,k)=>'<button aria-label="Ver foto '+(k+1)+' de '+name+'"><img loading="lazy" src="'+media(n)+'" alt=""></button>').join('')+'</div>':'')+(cta?'<a class="link" target="_blank" rel="noopener" href="'+cta[1]+'">'+cta[0]+' ↗︎</a>':'');
  const minis=[...el.querySelectorAll('.minis button')];
  function select(k=0){ $('#expImage').src=media(pics[k]);$('#expImage').alt=name;$('#expPhoto').onclick=()=>viewer(pics,k,name);minis.forEach((b,n)=>b.setAttribute('aria-pressed',n===k)) }
  minis.forEach((b,k)=>b.onclick=()=>{select(k);if(innerWidth<=780)viewer(pics,k,name)});
