@@ -6,7 +6,6 @@
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/fachada-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg"
   ],
   "fotos_carrossel": [
@@ -14,7 +13,6 @@
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/10/arrey-hotel-express-piracuruca.png",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-duplo1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-piracuruca1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal3.jpg"
@@ -78,18 +76,17 @@
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-piracuruca/rececao-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-duplo1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal3.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-solteiro4.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-casal2.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-duplo2.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/Arrey-Piracuruca-triplo-casal.jpg"
   ],
-  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
+  "foto_tour": "",
   "tour_360": "",
   "endereco": "Rodovia BR-343, s/n\nPiracuruca – PI, 64240-000",
   "bairro_texto": "Perto do Parque Nacional de Sete Cidades.",
-  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-itaueira-localizacao.jpg",
+  "foto_mapa": "assets/fotos/hoteis/arrey-express-hotel-piracuruca/fachada-1.jpg",
   "telefone": "(86) 99957-0085",
   "geo": "-3.945014,-41.723206",
   "desbravador": false

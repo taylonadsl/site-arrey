@@ -101,7 +101,7 @@
       "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-4.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-3.jpg",
-      "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-2.jpg"
+      "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-6.jpg"
     ]
   },
   {
@@ -219,7 +219,7 @@
     "link": "hotel/arrey-express-hotel-picos/index.html",
     "q": "22114",
     "desb": null,
-    "hd": "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg",
+    "hd": "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
     "mini": "assets/fotos/arrey-express-hotel-picos.jpg",
     "geo": [
       -7.0803073,
@@ -229,6 +229,7 @@
     "foto_base": "assets/fotos/arrey-express-hotel-picos.jpg",
     "fotos": [
       "assets/fotos/arrey-express-hotel-picos.jpg",
+      "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
@@ -256,6 +257,7 @@
     "foto_base": "assets/fotos/arrey-formula-hotel-itaueira.jpg",
     "fotos": [
       "assets/fotos/arrey-formula-hotel-itaueira.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel-itaueira/fachada-1.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-2.jpg",

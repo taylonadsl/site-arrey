@@ -3,7 +3,7 @@
   "cidade": "Picos",
   "titulo": "Moderno e\n*aconchegante.*",
   "fotos_abertura": [
-    "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg"
   ],
@@ -112,7 +112,7 @@
   "tour_360": "",
   "endereco": "Av. Severo Eulálio, 259-305, Canto da Várzea\nPicos – PI, 64600-000",
   "bairro_texto": "No bairro Canto da Várzea.",
-  "foto_mapa": "https://arreyhotels.com.br/wp-content/uploads/2025/10/PICOS-FACHADAA.jpg",
+  "foto_mapa": "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
   "telefone": "",
   "geo": "-7.0803073,-41.4884678",
   "desbravador": false

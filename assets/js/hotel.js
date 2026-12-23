@@ -23,7 +23,7 @@ const abertura=H.hero,TROCA=6500;
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(prontas.length>1&&!document.hidden&&scrollY<innerHeight)mostra((atual+1)%prontas.length)},TROCA);
 })();
 const tour=H.tour;
-$('#tour').onclick=()=>!tour?viewer(H.galeria,0,H.nome):show('<iframe title="Tour virtual" allowfullscreen src="'+tour+'"></iframe><div class="row"><a href="'+tour+'" target="_blank" rel="noopener">Abrir visita em outra aba ↗︎</a></div>',true);
+if($('#tour'))$('#tour').onclick=()=>!tour?viewer(H.galeria,0,H.nome):show('<iframe title="Tour virtual" allowfullscreen src="'+tour+'"></iframe><div class="row"><a href="'+tour+'" target="_blank" rel="noopener">Abrir visita em outra aba ↗︎</a></div>',true);
 const origin=H.geo;
 $('#showMap').onclick=()=>$('.map').innerHTML='<iframe title="Localização do hotel" src="https://www.google.com/maps?q='+origin+'&output=embed"></iframe>';
 const msg=t=>'https://wa.me/5586999961090?text='+encodeURIComponent(t);
@@ -170,7 +170,7 @@ $('#sun').textContent='Pôr do sol hoje por volta das '+sunset()+' (hora local).
 
  // Trocar a experiência faz a nova foto deslizar.
  const img=document.querySelector('#expImage');
- new MutationObserver(()=>img.animate([{translate:'-100% 0'},{translate:'0 0'}],{duration:800,easing:CURVA}))
+ if(img)new MutationObserver(()=>img.animate([{translate:'-100% 0'},{translate:'0 0'}],{duration:800,easing:CURVA}))
   .observe(img,{attributes:true,attributeFilter:['src']});
 })();
 

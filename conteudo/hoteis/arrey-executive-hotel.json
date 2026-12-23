@@ -82,9 +82,10 @@
       "link_salas": ""
     },
     {
-      "nome": "Gastronomia",
+      "nome": "Café da manhã",
       "texto": "Café da manhã variado todos os dias e opções à la carte de segunda a sexta.",
       "fotos": [
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-casal.jpg",
         "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
         "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2.jpg",
         "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3.jpg"

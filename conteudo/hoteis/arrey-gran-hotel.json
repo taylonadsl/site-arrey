@@ -9,15 +9,15 @@
   ],
   "fotos_carrossel": [
     "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-3.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-6.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-1.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-2.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/ap-senses-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/lazer-4.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-4.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-1.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-3.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-1.jpg"
   ],
@@ -137,12 +137,15 @@
       "nome": "Restaurante Barcelona",
       "texto": "Café da manhã, almoço e jantar. No American Bar, drinks e petiscos.",
       "fotos": [
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-1.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-2.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-3.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-4.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-5.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-6.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-7.jpg",
         "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-3.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-1.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-2.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-4.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-2.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-4.jpg"
+        "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-1.jpg"
       ],
       "link_salas": ""
     },
@@ -172,7 +175,8 @@
       "nome": "Centro de Eventos",
       "texto": "Salas com internet, som e iluminação, para até 1.500 pessoas.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-2.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-1.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-2.jpg",
         "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-1.jpg",
         "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-esmeralda-1.jpg",
         "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-esmeralda-2.jpg",
@@ -200,13 +204,14 @@
     }
   ],
   "galeria": [
+    "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-4.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-3.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-4.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-sense-confort-1.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/sala-de-eventos-gran-salao-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/ap-senses-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/luxo-casal-1.jpg"
