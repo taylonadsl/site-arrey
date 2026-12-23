@@ -45,7 +45,7 @@ if(abre){
   if(fs.length>1&&!calmo){let fi=0;troca=setInterval(()=>{if(document.hidden)return;fi=(fi+1)%fs.length;const n=document.createElement('img');n.alt=i.alt;n.className='on';n.src=fs[fi];
    const vai2=()=>{if(n.naturalHeight>n.naturalWidth*.9)n.classList.add('alta');fotos.append(n);n.animate([{opacity:0},{opacity:1}],{duration:3000,easing:'cubic-bezier(.45,0,.25,1)'});setTimeout(()=>{while(fotos.children.length>1&&fotos.lastChild===n)fotos.firstChild.remove()},3100)};
    n.complete?vai2():n.addEventListener('load',vai2,{once:true})},dur/fs.length)}
-  escreve(frase,h.frase);folga();nome.textContent=h.nome;cid.textContent=h.cidade+', Piauí';logo.style.display='';logo.hidden=false;logo.alt='';logo.src=h.logo;ver.href=h.link;res.dataset.hotel=h.id;
+  escreve(frase,h.frase);folga();nome.textContent=h.nome;cid.textContent=h.cidade+', Piauí, Brasil';logo.style.display='';logo.hidden=false;logo.alt='';logo.src=h.logo;ver.href=h.link;res.dataset.hotel=h.id;
   carrega(H[(at+1)%H.length]);clearTimeout(rel);if(!parou)rel=setTimeout(function g(){document.hidden||scrollY>innerHeight?rel=setTimeout(g,1500):vai(at+1)},dur)}
  bot.forEach((b,i)=>b.onclick=()=>vai(i,1));vai(0);
  let tx;abre.addEventListener('touchstart',e=>tx=e.target.closest('.indice')?null:e.touches[0].clientX,{passive:true});abre.addEventListener('touchend',e=>{if(tx==null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)vai(at+(d<0?1:-1),1)});
