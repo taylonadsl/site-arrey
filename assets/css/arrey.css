@@ -284,3 +284,5 @@ html{-webkit-text-size-adjust:100%}a,button,label,.leque article{-webkit-tap-hig
 @media(prefers-reduced-motion:no-preference){.casa .fotos img.alta.on{animation:respira2 20s linear both,desce2 7s ease-in-out .6s both}}
 @keyframes desce2{from{object-position:50% 42%}to{object-position:50% 100%}}
 @media (min-width:781px){.casa .fotos img.alta{object-position:50% 42%}}
+
+.indice button{white-space:nowrap;padding-right:22px}
