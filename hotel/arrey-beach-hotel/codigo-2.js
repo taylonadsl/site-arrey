@@ -119,7 +119,7 @@ rooms.forEach(([title,pics,cabe,desc])=>{
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 const experiences=[
  ['Lazer','Piscina, arena de areia, sala fitness, sala de jogos e playground, para adultos e crianças.',['lz2','lz3','lz1','lazer2','lazer4','lazer5'],null,true],
- ['Auditório','Espaço para até 70 pessoas, para reuniões corporativas, treinamentos e aulas de pós-graduação.',['evento'],['Falar sobre seu evento',msg('Olá! Gostaria de informações sobre eventos no auditório do Arrey Beach Hotel.')]]
+ ['Auditório','Espaço para até 70 pessoas, para reuniões corporativas, treinamentos e aulas de pós-graduação.',['evento'],['Reservas pelo WhatsApp',msg('Olá! Gostaria de informações sobre eventos no auditório do Arrey Beach Hotel.')]]
 ];
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;

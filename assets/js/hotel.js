@@ -60,7 +60,7 @@ rooms.forEach(([title,pics,cabe,desc,area])=>{
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 if(!H.experiencias.length){document.getElementById('experiencias')?.remove();document.querySelectorAll('a[href="#experiencias"]').forEach(a=>(a.closest('li')||a).remove())}
-const experiences=H.experiencias.map(e=>[e[0],e[1],e[2],e[3]&&[/wa\.me/.test(e[3])?'Falar no WhatsApp':'Conhecer as salas',e[3]],e[2].length>1]);
+const experiences=H.experiencias.map(e=>[e[0],e[1],e[2],e[3]&&[/wa\.me/.test(e[3])?'Reservas pelo WhatsApp':'Conhecer as salas',e[3]],e[2].length>1]);
 experiences.forEach(([name,desc,pics,cta,mostra],i)=>{
  const el=document.createElement('details');el.name='experience';el.open=!i;
  el.innerHTML='<summary>'+name+'</summary>'+(desc?'<p>'+desc+'</p>':'')+(mostra?'<div class="minis'+(pics.length>7?' muitas':'')+'">'+pics.map((n,k)=>'<button aria-label="Ver foto '+(k+1)+' de '+name+'"><img src="'+media(n)+'" alt=""></button>').join('')+'</div>':'')+(cta?'<a class="link" href="'+cta[1]+'"'+(/^https?:/.test(cta[1])?' target="_blank" rel="noopener"':'')+'>'+cta[0]+' ↗︎</a>':'');
