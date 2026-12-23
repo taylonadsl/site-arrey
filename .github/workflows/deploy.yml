@@ -1,0 +1,54 @@
+name: Deploy do site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Um deploy por vez, sem interromper um envio pela metade.
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Só publica depois que a variável DEPLOY_PATH for cadastrada no GitHub.
+    if: vars.DEPLOY_PATH != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+      SSH_HOST: ${{ secrets.SSH_HOST }}
+      SSH_PORT: ${{ secrets.SSH_PORT }}
+      SSH_USER: ${{ secrets.SSH_USER }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar a chave SSH
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy; printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts)
+
+      # Sem --delete: nada que já existe no servidor é apagado.
+      # Os excludes protegem o WordPress e a página reveillon-2026.
+      - name: Enviar os arquivos
+        run: |
+          rsync -rz --checksum --delay-updates --itemize-changes \
+            --chmod=D755,F644 \
+            --exclude='.*' \
+            --exclude='/wp-*' \
+            --exclude='*.php' \
+            --exclude='/xmlrpc.php' \
+            --exclude='/cgi-bin' \
+            --exclude='/reveillon-2026' \
+            --exclude='/ALTERA*' \
+            --exclude='/Enviar para o GitHub' \
+            --exclude='*.txt' \
+            -e "ssh -i ~/.ssh/deploy -p $SSH_PORT -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
+            ./ "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"
