@@ -177,9 +177,9 @@
     "foto_base": "assets/fotos/arrey-express-hotel.jpg",
     "fotos": [
       "assets/fotos/arrey-express-hotel.jpg",
-      "assets/fotos/hoteis/arrey-express-hotel/recepcao-1.jpg",
+      "assets/fotos/hoteis/arrey-express-hotel/recepcao-1-pessoas.jpg",
       "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-1.jpg",
-      "assets/fotos/hoteis/arrey-express-hotel/restaurante-4.jpg",
+      "assets/fotos/hoteis/arrey-express-hotel/restaurante-4-pessoas.jpg",
       "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-3.jpg"
     ]
   },
@@ -230,9 +230,9 @@
     "fotos": [
       "assets/fotos/arrey-express-hotel-picos.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
-      "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4.jpg",
+      "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4-pessoas.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
-      "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+      "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
       "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg"
     ]
   },
@@ -242,23 +242,23 @@
     "cidade": "Itaueira",
     "cor": "#4e4e4e",
     "frase": "Conforto e praticidade",
-    "foto": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
+    "foto": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1-pessoas.jpg",
     "logo": "assets/logos/arrey-formula-hotel-itaueira.png",
     "link": "hotel/arrey-formula-hotel-itaueira/index.html",
     "q": null,
     "desb": "formula-arrey-hotel-itaueira",
-    "hd": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
-    "mini": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
+    "hd": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1-pessoas.jpg",
+    "mini": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1-pessoas.jpg",
     "geo": [
       -7.59727,
       -43.032237
     ],
     "end": "Rodovia PI-140, Km 100, 1152, Alto Sereno, Itaueira, Piauí, Brasil, 64820-000",
-    "foto_base": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
+    "foto_base": "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1-pessoas.jpg",
     "fotos": [
-      "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-1-pessoas.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/fachada-1.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel-itaueira/recepcao-3-pessoas.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-single-4.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/restaurante-2.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-itaueira/ap-duplo-2.jpg"

@@ -4,22 +4,22 @@
   "titulo": "Moderno e\n*aconchegante.*",
   "fotos_abertura": [
     "assets/fotos/hoteis/arrey-express-hotel-picos/fachada-1.jpg",
-    "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
     "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-restaurante.jpg"
   ],
   "fotos_carrossel": [
-    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-2.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-2.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-3.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-3-pessoas.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-2.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3-pessoas.jpg"
   ],
   "sobre_titulo": "Um hotel novo *em Picos*",
   "sobre_texto": "Estrutura moderna, para quem chega a Picos a trabalho ou a lazer.",
@@ -76,11 +76,11 @@
       "nome": "Café da manhã",
       "texto": "Variado, todos os dias, das 6h às 10h.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1-pessoas.jpg",
         "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-2.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4-pessoas.jpg",
         "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-2.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3.jpg"
+        "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3-pessoas.jpg"
       ],
       "link_salas": ""
     },
@@ -88,27 +88,27 @@
       "nome": "Área de convivência",
       "texto": "Um espaço para a família, os amigos ou uma conversa de negócios.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
         "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-2.jpg",
-        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-3.jpg",
+        "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-3-pessoas.jpg",
         "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-1.jpg"
       ],
       "link_salas": ""
     }
   ],
   "galeria": [
-    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-4-pessoas.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/cafe-da-manha-2.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-2.jpg",
     "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-classico-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-twin-1.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-2.jpg",
-    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-2.jpg"
+    "assets/fotos/hoteis/arrey-express-hotel-picos/restaurante-3-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-express-hotel-picos/ap-triplo-casal-1.jpg"
   ],
-  "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/picos-interior.jpg",
+  "foto_tour": "assets/fotos/hoteis/arrey-express-hotel-picos/recepcao-1-pessoas.jpg",
   "tour_360": "",
   "endereco": "Av. Severo Eulálio, 259-305, Canto da Várzea\nPicos, Piauí, Brasil, 64600-000",
   "bairro_texto": "No bairro Canto da Várzea.",
