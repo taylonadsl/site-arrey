@@ -2368,7 +2368,7 @@ rooms.forEach(([title,pics,desc],i)=>{
 });
 // Nome, texto, fotos, botão [texto, link], miniaturas (true). Sem botão: deixe vazio. Para incluir fotos, acrescente o número na lista.
 const experiences=[
- ['Gastronomia','Conheça nosso rooftop Vista GastroBar.',['rt3','rt2','rt11','rt4','rt5','rt6','rt8','rt9','rt10','rt7','cm1','84','96','65'],['Ver cardápio','https://drive.google.com/file/d/1WXuygvBf11NSSVdL8rKILftZ1qn0HV-J/view?usp=sharing'],true],
+ ['Gastronomia','Conheça nosso rooftop Vista GastroBar.',['rt3','rt2','rt11','rt4','rt5','rt6','rt8','rt9','rt10','rt7','cm1','84','96','65'],['Ver cardápio','https://drive.google.com/file/d/11FLlhKx14f0TNUKfQskrnFkz2f0d0dve/view?usp=sharing'],true],
  ['Spa','Massagens e tratamentos faciais e corporais.',[80,69,68,61]],
  ['Piscina','Entre um mergulho e outro, descanse nas espreguiçadeiras e aproveite o dia sem pressa.',['al2','al1','81','101','100','82','83','102','75','103','77'],null,true],
  ['Sala fitness','Para quem gosta de manter os treinos também durante a viagem.',['ft2','ft1','ft3','72'],null,true],
