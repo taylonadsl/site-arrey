@@ -98,7 +98,7 @@
     "fotos": [
       "assets/fotos/hoteis/arrey-gran-hotel/suite-sense-confort-1.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-3.jpg",
-      "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
+      "assets/fotos/hoteis/arrey-gran-hotel/lazer-2-pessoas.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-4.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-3.jpg",
       "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-6.jpg"
@@ -124,10 +124,10 @@
     "foto_base": "assets/fotos/enviadas/executive-entrada.jpg",
     "fotos": [
       "assets/fotos/enviadas/executive-entrada.jpg",
-      "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
-      "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2.jpg",
+      "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1-pessoas.jpg",
+      "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2-pessoas.jpg",
       "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
-      "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3.jpg"
+      "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3-pessoas.jpg"
     ]
   },
   {
@@ -150,10 +150,10 @@
     "foto_base": "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-pq.png",
     "fotos": [
       "https://arreyhotels.com.br/wp-content/uploads/2025/11/arrey-formula-pq.png",
-      "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel/area-de-lazer-3-pessoas.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel/ap-superior-sgl-queen-2.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2.jpg"
+      "assets/fotos/hoteis/arrey-formula-hotel/cafe-da-manha-4-pessoas.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel/recepcao-2-pessoas.jpg"
     ]
   },
   {
@@ -180,7 +180,7 @@
       "assets/fotos/hoteis/arrey-express-hotel/recepcao-1-pessoas.jpg",
       "assets/fotos/hoteis/arrey-express-hotel/superior-casal-single-1.jpg",
       "assets/fotos/hoteis/arrey-express-hotel/restaurante-4-pessoas.jpg",
-      "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-3.jpg"
+      "assets/fotos/hoteis/arrey-express-hotel/cafe-da-manha-3-pessoas.jpg"
     ]
   },
   {
@@ -285,10 +285,10 @@
     "foto_base": "assets/fotos/arrey-formula-hotel-urucui.jpg",
     "fotos": [
       "assets/fotos/arrey-formula-hotel-urucui.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel-urucui/area-de-lazer-3.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel-urucui/espaco-fitness-1.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel-urucui/area-de-lazer-3-pessoas.jpg",
+      "assets/fotos/hoteis/arrey-formula-hotel-urucui/espaco-fitness-1-pessoas.jpg",
       "assets/fotos/hoteis/arrey-formula-hotel-urucui/ap-casal-2.jpg",
-      "assets/fotos/hoteis/arrey-formula-hotel-urucui/cafe-da-manha-2.jpg"
+      "assets/fotos/hoteis/arrey-formula-hotel-urucui/cafe-da-manha-2-pessoas.jpg"
     ]
   }
 ]

@@ -8,14 +8,14 @@
     "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-1.jpg"
   ],
   "fotos_carrossel": [
-    "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/lazer-2-pessoas.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-6.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-2.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/ap-senses-1.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/lazer-4.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/lazer-4-pessoas.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-4.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/barcelona-novo-3.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-2.jpg",
@@ -153,10 +153,10 @@
       "nome": "Academia e piscina",
       "texto": "Academia aberta 24 horas e piscina coberta para os hóspedes.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/lazer-4.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/lazer-1.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/lazer-3.jpg"
+        "assets/fotos/hoteis/arrey-gran-hotel/lazer-2-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/lazer-4-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/lazer-1-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/lazer-3-pessoas.jpg"
       ],
       "link_salas": ""
     },
@@ -197,8 +197,9 @@
       "nome": "Recepção",
       "texto": "Recepção 24 horas, com o American Bar ao lado.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1.jpg",
-        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-3.jpg"
+        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-3-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-2-pessoas.jpg"
       ],
       "link_salas": ""
     }
@@ -208,12 +209,12 @@
     "assets/fotos/hoteis/arrey-gran-hotel/eventos-novo-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/barcelona-restaurante-3.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-senses-2.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/lazer-2.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/lazer-2-pessoas.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-essence-4.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/espaco-senses-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/suite-sense-confort-1.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/ap-senses-1.jpg",
-    "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1.jpg",
+    "assets/fotos/hoteis/arrey-gran-hotel/american-bar-e-recepcao-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-gran-hotel/luxo-casal-1.jpg"
   ],
   "foto_tour": "https://arreyhotels.com.br/wp-content/uploads/2025/11/gran-arrey-gastronomia1.jpg",

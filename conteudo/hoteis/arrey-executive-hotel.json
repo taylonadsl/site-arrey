@@ -6,17 +6,17 @@
     "assets/fotos/enviadas/executive-entrada.jpg"
   ],
   "fotos_carrossel": [
-    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-3.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-1.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-1.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-2.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-2-pessoas.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-1.jpg"
   ],
   "sobre_titulo": "Perto dos negócios, *longe da pressa*",
@@ -64,10 +64,10 @@
       "nome": "Piscina e convivência",
       "texto": "Piscina, área de convivência e sala fitness espaçosa.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-3.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-4.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-2-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-3-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-4-pessoas.jpg"
       ],
       "link_salas": ""
     },
@@ -75,9 +75,9 @@
       "nome": "Espaço fitness",
       "texto": "Sala fitness equipada para manter o treino durante a viagem.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-2.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-1.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-2-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-1-pessoas.jpg"
       ],
       "link_salas": ""
     },
@@ -86,9 +86,9 @@
       "texto": "Café da manhã variado todos os dias e opções à la carte de segunda a sexta.",
       "fotos": [
         "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-casal.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-2-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-3-pessoas.jpg"
       ],
       "link_salas": ""
     },
@@ -110,19 +110,19 @@
       "nome": "Recepção",
       "texto": "Atendimento 24 horas e um ambiente acolhedor para quem chega.",
       "fotos": [
-        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-1.jpg",
-        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-2.jpg"
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-3-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-1-pessoas.jpg",
+        "assets/fotos/hoteis/arrey-executive-hotel/recepcao-2-pessoas.jpg"
       ],
       "link_salas": ""
     }
   ],
   "galeria": [
-    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/area-de-lazer-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-1.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/espaco-fitness-3-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-queen-4.jpg",
-    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1.jpg",
+    "assets/fotos/hoteis/arrey-executive-hotel/cafe-da-manha-1-pessoas.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/superior-dbl-twin-1.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/sala-de-eventos-3.jpg",
     "assets/fotos/hoteis/arrey-executive-hotel/vivaz-sgl-queen-3.jpg",
